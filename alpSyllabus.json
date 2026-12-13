@@ -1,0 +1,240 @@
+[
+  {
+    "id": "u4_ret_sec",
+    "unit": 4,
+    "category": "Section",
+    "reference": "Sections 4.1 – 4.4",
+    "title": "Concepts of functions, domain & range, function evaluation, standard graphs, and inverse functions",
+    "status": "retained",
+    "note": "Core examinable theory and graphical concepts for BISE 2027."
+  },
+  {
+    "id": "u4_ret_ex41",
+    "unit": 4,
+    "category": "Exercise",
+    "reference": "Exercise 4.1 (Complete)",
+    "title": "All questions retained",
+    "status": "retained",
+    "note": "Included in full for BISE 2027 preparation."
+  },
+  {
+    "id": "u4_ret_ex42",
+    "unit": 4,
+    "category": "Exercise",
+    "reference": "Exercise 4.2 (Complete)",
+    "title": "All questions retained",
+    "status": "retained",
+    "note": "Included in full for BISE 2027 preparation."
+  },
+  {
+    "id": "u4_ret_rev4",
+    "unit": 4,
+    "category": "Review Exercise",
+    "reference": "Review Exercise 4: Q1 – Q8",
+    "title": "Questions 1 to 8 retained",
+    "status": "retained",
+    "note": "MCQ and short/long review items mapped to Sections 4.1–4.4."
+  },
+  {
+    "id": "u4_exc_sec45",
+    "unit": 4,
+    "category": "Section",
+    "reference": "Section 4.5 (Examples 15 & 16)",
+    "title": "Solving Real-life Problems Involving Function",
+    "pages": "92–93",
+    "status": "excluded",
+    "note": "Deleted under revised ALP. Blocked from workbook lessons and exam questions."
+  },
+  {
+    "id": "u4_exc_sec46",
+    "unit": 4,
+    "category": "Section",
+    "reference": "Section 4.6 (Examples 17 & 18)",
+    "title": "Solving Real-life Problems Involving Absolute Valued Function",
+    "pages": "93",
+    "status": "excluded",
+    "note": "Deleted under revised ALP. Blocked from workbook lessons and exam questions."
+  },
+  {
+    "id": "u4_exc_ex43",
+    "unit": 4,
+    "category": "Exercise",
+    "reference": "Exercise 4.3 (Entire Exercise)",
+    "title": "Real-life function & absolute-value application problems",
+    "pages": "94",
+    "status": "excluded",
+    "note": "Entire exercise deleted under revised ALP."
+  },
+  {
+    "id": "u4_exc_rev4",
+    "unit": 4,
+    "category": "Review Exercise",
+    "reference": "Review Exercise 4: Q9, Q10, Q11",
+    "title": "Excluded review items",
+    "pages": "96",
+    "status": "excluded",
+    "note": "Deleted under revised ALP."
+  },
+  {
+    "id": "u5_ret_sec51_52",
+    "unit": 5,
+    "category": "Section",
+    "reference": "Sections 5.1 & 5.2",
+    "title": "Fundamental concepts of algebraic fractions, simplification, addition, subtraction, multiplication, and division",
+    "status": "retained",
+    "note": "All definitions, rules, and retained examples prior to excluded Section 5.3 types."
+  },
+  {
+    "id": "u5_ret_sec53",
+    "unit": 5,
+    "category": "Section",
+    "reference": "Section 5.3 (Retained Subset)",
+    "title": "Equations reducible to quadratic form (retained types such as Type i)",
+    "status": "retained",
+    "note": "Includes quadratic-reducible Type (i) forms matching Exercise 5.4 Q1 (i–iii)."
+  },
+  {
+    "id": "u5_ret_ex51_53",
+    "unit": 5,
+    "category": "Exercise",
+    "reference": "Exercises 5.1, 5.2, 5.3 (Complete)",
+    "title": "All questions in Exercises 5.1, 5.2, and 5.3 retained",
+    "status": "retained",
+    "note": "Included in full for BISE 2027 preparation."
+  },
+  {
+    "id": "u5_ret_ex54",
+    "unit": 5,
+    "category": "Exercise",
+    "reference": "Exercise 5.4: Q1 (parts i, ii, iii)",
+    "title": "Retained parts (i–iii) of Question 1",
+    "status": "retained",
+    "note": "Only sub-parts (i), (ii), and (iii) are examinable."
+  },
+  {
+    "id": "u5_ret_rev5",
+    "unit": 5,
+    "category": "Review Exercise",
+    "reference": "Review Exercise 5: Q1 (i–vi), Q2, Q3, Q4 (i, ii)",
+    "title": "Retained review questions",
+    "status": "retained",
+    "note": "Exact retained bounds for BISE 2027 review."
+  },
+  {
+    "id": "u5_exc_sec53",
+    "unit": 5,
+    "category": "Section",
+    "reference": "Section 5.3 (Examples 11 to 13)",
+    "title": "Type (ii) Exponential Equations, Type (iii) Reciprocal Equations, Type (iv) (x+a)(x+b)(x+c)(x+d) = k",
+    "pages": "103–106",
+    "status": "excluded",
+    "note": "Deleted under revised ALP. Excluded from all practice and mock tests."
+  },
+  {
+    "id": "u5_exc_ex54",
+    "unit": 5,
+    "category": "Exercise",
+    "reference": "Exercise 5.4: Q1 (parts iv to xii)",
+    "title": "Excluded sub-parts of Question 1",
+    "pages": "106–107",
+    "status": "excluded",
+    "note": "Deleted under revised ALP."
+  },
+  {
+    "id": "u5_exc_sec54",
+    "unit": 5,
+    "category": "Section",
+    "reference": "Section 5.4 (Examples 14 & 15)",
+    "title": "Real World Problems",
+    "pages": "107–108",
+    "status": "excluded",
+    "note": "Deleted under revised ALP."
+  },
+  {
+    "id": "u5_exc_ex55",
+    "unit": 5,
+    "category": "Exercise",
+    "reference": "Exercise 5.5 (Entire Exercise)",
+    "title": "Real-world problems exercise",
+    "pages": "108–109",
+    "status": "excluded",
+    "note": "Entire exercise deleted under revised ALP."
+  },
+  {
+    "id": "u5_exc_rev5",
+    "unit": 5,
+    "category": "Review Exercise",
+    "reference": "Review Exercise 5: Q1 (vii, viii), Q4 (iii–vii), Q5, Q6, Q7",
+    "title": "Excluded review items",
+    "pages": "110",
+    "status": "excluded",
+    "note": "Deleted under revised ALP."
+  },
+  {
+    "id": "u6_ret_sec61_65",
+    "unit": 6,
+    "category": "Section",
+    "reference": "Sections 6.1 – 6.5",
+    "title": "Concepts of vectors, position vectors, component form, vector addition & subtraction, scalar multiplication, and unit vectors",
+    "status": "retained",
+    "note": "All foundational vector theory and algebraic component operations retained."
+  },
+  {
+    "id": "u6_ret_ex61_62",
+    "unit": 6,
+    "category": "Exercise",
+    "reference": "Exercise 6.1 (Complete), Exercise 6.2 (Complete)",
+    "title": "All questions in Exercises 6.1 and 6.2 retained",
+    "status": "retained",
+    "note": "Included in full for BISE 2027 preparation."
+  },
+  {
+    "id": "u6_ret_rev6",
+    "unit": 6,
+    "category": "Review Exercise",
+    "reference": "Review Exercise 6: Q1 (i–vi), Q2, Q3, Q4, Q5",
+    "title": "Retained review questions",
+    "status": "retained",
+    "note": "Excludes Q1 (vii) and Q6–Q10."
+  },
+  {
+    "id": "u6_exc_sec66",
+    "unit": 6,
+    "category": "Section",
+    "reference": "Section 6.6 (Example 9)",
+    "title": "Translation by vector",
+    "pages": "119–120",
+    "status": "excluded",
+    "note": "Deleted under revised ALP."
+  },
+  {
+    "id": "u6_exc_sec67",
+    "unit": 6,
+    "category": "Section",
+    "reference": "Section 6.7 (Examples 10 to 13)",
+    "title": "Solution and Application of Geometric Problems Involving Vectors",
+    "pages": "120–122",
+    "status": "excluded",
+    "note": "Deleted under revised ALP."
+  },
+  {
+    "id": "u6_exc_ex63",
+    "unit": 6,
+    "category": "Exercise",
+    "reference": "Exercise 6.3 (Entire Exercise)",
+    "title": "Translation and geometric proof applications",
+    "pages": "122–123",
+    "status": "excluded",
+    "note": "Entire exercise deleted under revised ALP."
+  },
+  {
+    "id": "u6_exc_rev6",
+    "unit": 6,
+    "category": "Review Exercise",
+    "reference": "Review Exercise 6: Q1 (vii), Q6, Q7, Q8, Q9, Q10",
+    "title": "Excluded review items",
+    "pages": "124",
+    "status": "excluded",
+    "note": "Deleted under revised ALP."
+  }
+]

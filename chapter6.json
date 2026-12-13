@@ -1,0 +1,445 @@
+{
+  "unit": 6,
+  "chapterTitle": "Vectors in Plane",
+  "retainedScopeSummary": "Sections 6.1 to 6.5 · Exercise 6.1 (Complete) · Exercise 6.2 (Complete) · Review Exercise 6: Q1 (i–vi), Q2, Q3, Q4, Q5",
+  "excludedGuardrailNote": "Section 6.6 (Translation by vector, Example 9), Section 6.7 (Geometric vector applications, Examples 10–13), Exercise 6.3, and Review Exercise 6 (Q1 vii, Q6–Q10) are deleted under the revised ALP.",
+  "introduction": "Unlike ordinary numbers (scalars) that only describe size, a vector describes both how big something is (magnitude) and which way it points (direction). In Chapter 6, you represent vectors in the 2D coordinate plane using horizontal unit vector i and vertical unit vector j, compute lengths, combine vectors algebraically, and scale vectors to unit length.",
+  "learningObjectives": [
+    "Distinguish vector quantities from scalars and write position vectors from origin O(0, 0).",
+    "Convert directed segments AB between two plane points into component form xi + yj.",
+    "Compute vector magnitude |v| = √(x² + y²) and solve component-equality equations.",
+    "Perform vector addition, vector subtraction, and scalar multiplication algebraically and visually.",
+    "Calculate the unit vector v̂ = v / |v| and construct vectors of any specified magnitude."
+  ],
+  "topics": [
+    {
+      "id": "ch6_t1_position_components",
+      "sectionRef": "Sections 6.1–6.2",
+      "exerciseAlignment": "Exercise 6.1 · Review Ex 6 (Q1 i–iii, Q2)",
+      "title": "Vector Concepts, Position Vectors, and Component Form",
+      "diagramType": "position_displacement",
+      "explanation": "In a 2D plane, any arrow starting at the origin O(0, 0) and ending at P(x, y) is the position vector OP = xi + yj. If a vector instead starts at A(x₁, y₁) and ends at B(x₂, y₂), you shift it back to the origin by subtracting A from B: AB = OB - OA = (x₂ - x₁)i + (y₂ - y₁)j. Its length comes straight from the Pythagorean theorem.",
+      "whyMethodMatters": "Converting geometric arrows into xi + yj component form turns directional geometry into simple arithmetic on x-numbers and y-numbers separately.",
+      "definitions": [
+        {
+          "term": "Position Vector OP",
+          "explanation": "A vector anchored at origin O(0, 0) pointing to P(x, y).",
+          "formulaLatex": "\\overrightarrow{OP} = x\\mathbf{i} + y\\mathbf{j} = \\langle x, y \\rangle"
+        },
+        {
+          "term": "Displacement Vector AB",
+          "explanation": "The vector from initial point A to terminal point B.",
+          "formulaLatex": "\\overrightarrow{AB} = \\overrightarrow{OB} - \\overrightarrow{OA} = (x_2 - x_1)\\mathbf{i} + (y_2 - y_1)\\mathbf{j}"
+        },
+        {
+          "term": "Magnitude (Length)",
+          "explanation": "The non-negative Euclidean length of vector v = xi + yj.",
+          "formulaLatex": "|\\mathbf{v}| = \\sqrt{x^2 + y^2}"
+        }
+      ],
+      "rulesAndFormulas": [
+        {
+          "title": "Component Equality Rule",
+          "latex": "a\\mathbf{i} + b\\mathbf{j} = c\\mathbf{i} + d\\mathbf{j} \\iff a = c \\text{ and } b = d",
+          "note": "Match horizontal i-coefficients with each other and vertical j-coefficients with each other."
+        }
+      ],
+      "solvedExamples": [
+        {
+          "id": "ch6_t1_ex1",
+          "title": "Solved Example 1: Vector Between Two Points & Length",
+          "problemText": "Given A(-3, 2) and B(5, -4), find vector AB in component form and compute |AB|.",
+          "hint": "Subtract coordinates of initial point A from terminal point B: (5 - (-3))i + (-4 - 2)j.",
+          "whyMethod": "Subtracting terminal minus initial measures the exact horizontal and vertical change from A to B.",
+          "steps": [
+            {
+              "label": "Step 1 · Write position vectors",
+              "explanation": "Express A and B relative to the origin.",
+              "mathLatex": "\\overrightarrow{OA} = -3\\mathbf{i} + 2\\mathbf{j}, \\quad \\overrightarrow{OB} = 5\\mathbf{i} - 4\\mathbf{j}"
+            },
+            {
+              "label": "Step 2 · Compute AB = OB - OA",
+              "explanation": "Subtract corresponding components carefully.",
+              "mathLatex": "\\overrightarrow{AB} = (5 - (-3))\\mathbf{i} + (-4 - 2)\\mathbf{j} = 8\\mathbf{i} - 6\\mathbf{j}"
+            },
+            {
+              "label": "Step 3 · Calculate magnitude",
+              "explanation": "Apply √(x² + y²).",
+              "mathLatex": "|\\overrightarrow{AB}| = \\sqrt{8^2 + (-6)^2} = \\sqrt{64 + 36} = 10"
+            }
+          ],
+          "finalAnswerLatex": "\\overrightarrow{AB} = 8\\mathbf{i} - 6\\mathbf{j}, \\quad |\\overrightarrow{AB}| = 10"
+        },
+        {
+          "id": "ch6_t1_ex2",
+          "title": "Solved Example 2: Solving for Unknown Scalars via Equality",
+          "problemText": "Find m and n if (4m - 3)i + (2n + 1)j = 9i - 7j.",
+          "problemLatex": "(4m - 3)\\mathbf{i} + (2n + 1)\\mathbf{j} = 9\\mathbf{i} - 7\\mathbf{j}",
+          "hint": "Split into two separate equations: one for i-coefficients and one for j-coefficients.",
+          "whyMethod": "Because i and j are perpendicular unit axes, components along them are completely independent.",
+          "steps": [
+            {
+              "label": "Step 1 · Equate i-components",
+              "explanation": "Solve 4m - 3 = 9.",
+              "mathLatex": "4m - 3 = 9 \\implies 4m = 12 \\implies m = 3"
+            },
+            {
+              "label": "Step 2 · Equate j-components",
+              "explanation": "Solve 2n + 1 = -7.",
+              "mathLatex": "2n + 1 = -7 \\implies 2n = -8 \\implies n = -4"
+            }
+          ],
+          "finalAnswerLatex": "m = 3, \\quad n = -4"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "mistake": "Subtracting Initial minus Terminal (OA - OB) instead of OB - OA.",
+          "wrongLatex": "\\overrightarrow{AB} = \\overrightarrow{OA} - \\overrightarrow{OB}",
+          "correction": "Always subtract Terminal minus Initial: OB - OA. Reversing gives the opposite vector BA.",
+          "rightLatex": "\\overrightarrow{AB} = \\overrightarrow{OB} - \\overrightarrow{OA}"
+        }
+      ],
+      "conceptCheck": {
+        "id": "ch6_t1_cc",
+        "prompt": "What is the magnitude of r = -7i + 24j?",
+        "hint": "Compute √((-7)² + 24²).",
+        "options": [
+          {"id": "a", "label": "17", "latex": "17"},
+          {"id": "b", "label": "25", "latex": "25"},
+          {"id": "c", "label": "31", "latex": "31"},
+          {"id": "d", "label": "√527", "latex": "\\sqrt{527}"}
+        ],
+        "correctOptionId": "b",
+        "explanation": "|r| = √(49 + 576) = √625 = 25."
+      }
+    },
+    {
+      "id": "ch6_t2_operations_scalar",
+      "sectionRef": "Sections 6.3–6.4",
+      "exerciseAlignment": "Exercise 6.1 & 6.2 · Review Ex 6 (Q1 iv, Q3–Q4)",
+      "title": "Vector Addition, Subtraction, and Scalar Multiplication",
+      "diagramType": "vector_add_unit",
+      "explanation": "Adding two vectors places the tail of the second vector at the head of the first; algebraically you simply add their i-components and j-components. Multiplying a vector by a real number k stretches or shrinks its length by |k|—and flips its direction 180° if k is negative.",
+      "whyMethodMatters": "Component-wise addition and scalar multiplication follow normal linear algebra rules, letting you solve vector equations just like ordinary linear equations.",
+      "definitions": [
+        {
+          "term": "Vector Addition & Subtraction",
+          "explanation": "Combine horizontal i-parts together and vertical j-parts together.",
+          "formulaLatex": "(a_1\\mathbf{i} + b_1\\mathbf{j}) \\pm (a_2\\mathbf{i} + b_2\\mathbf{j}) = (a_1 \\pm a_2)\\mathbf{i} + (b_1 \\pm b_2)\\mathbf{j}"
+        },
+        {
+          "term": "Scalar Multiplication",
+          "explanation": "Multiply each component by real scalar k.",
+          "formulaLatex": "k(a\\mathbf{i} + b\\mathbf{j}) = (ka)\\mathbf{i} + (kb)\\mathbf{j}"
+        }
+      ],
+      "rulesAndFormulas": [
+        {
+          "title": "Parallel Vectors Condition",
+          "latex": "\\mathbf{u} \\parallel \\mathbf{v} \\iff \\mathbf{v} = k\\mathbf{u} \\quad (k \\neq 0)",
+          "note": "Corresponding component ratios vₓ/uₓ and vᵧ/uᵧ must be equal."
+        }
+      ],
+      "solvedExamples": [
+        {
+          "id": "ch6_t2_ex1",
+          "title": "Solved Example 1: Linear Combinations 2a + 3b and a - 2b",
+          "problemText": "If a = 4i - 3j and b = -2i + 7j, find 2a + 3b and a - 2b.",
+          "hint": "Multiply each vector by its scalar first, then combine matching i and j components.",
+          "whyMethod": "Scaling each vector independently prevents sign errors when subtracting.",
+          "steps": [
+            {
+              "label": "Step 1 · Compute 2a + 3b",
+              "explanation": "2a = 8i - 6j and 3b = -6i + 21j.",
+              "mathLatex": "2\\mathbf{a} + 3\\mathbf{b} = (8 - 6)\\mathbf{i} + (-6 + 21)\\mathbf{j} = 2\\mathbf{i} + 15\\mathbf{j}"
+            },
+            {
+              "label": "Step 2 · Compute a - 2b",
+              "explanation": "-2b = +4i - 14j.",
+              "mathLatex": "\\mathbf{a} - 2\\mathbf{b} = (4 + 4)\\mathbf{i} + (-3 - 14)\\mathbf{j} = 8\\mathbf{i} - 17\\mathbf{j}"
+            }
+          ],
+          "finalAnswerLatex": "2\\mathbf{a} + 3\\mathbf{b} = 2\\mathbf{i} + 15\\mathbf{j}, \\quad \\mathbf{a} - 2\\mathbf{b} = 8\\mathbf{i} - 17\\mathbf{j}"
+        },
+        {
+          "id": "ch6_t2_ex2",
+          "title": "Solved Example 2: Solving a Vector Equation",
+          "problemText": "Solve for vector x if 3x - a = b, where a = 2i - j and b = 7i + 10j.",
+          "hint": "Add a to both sides first, then divide by 3.",
+          "whyMethod": "Isolating 3x algebraically first reduces arithmetic to a single addition and division.",
+          "steps": [
+            {
+              "label": "Step 1 · Compute 3x = a + b",
+              "explanation": "Add components of a and b.",
+              "mathLatex": "3\\mathbf{x} = (2 + 7)\\mathbf{i} + (-1 + 10)\\mathbf{j} = 9\\mathbf{i} + 9\\mathbf{j}"
+            },
+            {
+              "label": "Step 2 · Divide by 3",
+              "explanation": "Multiply each component by 1/3.",
+              "mathLatex": "\\mathbf{x} = 3\\mathbf{i} + 3\\mathbf{j}"
+            }
+          ],
+          "finalAnswerLatex": "\\mathbf{x} = 3\\mathbf{i} + 3\\mathbf{j}"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "mistake": "Forgetting to distribute a negative scalar to the j-component.",
+          "wrongLatex": "-2(-2\\mathbf{i} + 7\\mathbf{j}) = 4\\mathbf{i} + 14\\mathbf{j}",
+          "correction": "-2 multiplies BOTH -2i and +7j, giving +4i - 14j.",
+          "rightLatex": "-2(-2\\mathbf{i} + 7\\mathbf{j}) = 4\\mathbf{i} - 14\\mathbf{j}"
+        }
+      ],
+      "conceptCheck": {
+        "id": "ch6_t2_cc",
+        "prompt": "Find p such that u = 3i - 5j and v = -9i + pj are parallel.",
+        "hint": "Compare the multiplier from 3 to -9 (k = -3) and apply it to -5.",
+        "options": [
+          {"id": "a", "label": "-15", "latex": "-15"},
+          {"id": "b", "label": "15", "latex": "15"},
+          {"id": "c", "label": "5/3", "latex": "\\frac{5}{3}"},
+          {"id": "d", "label": "-5/3", "latex": "-\\frac{5}{3}"}
+        ],
+        "correctOptionId": "b",
+        "explanation": "Since -9 = -3(3), we must have p = -3(-5) = 15."
+      }
+    },
+    {
+      "id": "ch6_t3_unit_vectors",
+      "sectionRef": "Section 6.5",
+      "exerciseAlignment": "Exercise 6.2 · Review Ex 6 (Q1 v–vi, Q5)",
+      "title": "Unit Vectors and Vectors of Specified Magnitude",
+      "explanation": "A unit vector has length exactly 1 and keeps only the direction of a vector. Dividing any non-zero vector w by its magnitude |w| shrinks or stretches it to length 1. Once you have that unit vector ŵ, multiplying by any positive number m builds a vector of exact length m in the same direction (or -m for the opposite direction).",
+      "whyMethodMatters": "Normalizing to length 1 first separates 'direction' from 'size', making it effortless to rescale to any target magnitude.",
+      "definitions": [
+        {
+          "term": "Unit Vector v̂",
+          "explanation": "A vector of magnitude 1 pointing in the direction of non-zero vector v.",
+          "formulaLatex": "\\hat{\\mathbf{v}} = \\frac{\\mathbf{v}}{|\\mathbf{v}|}, \\quad |\\hat{\\mathbf{v}}| = 1"
+        }
+      ],
+      "rulesAndFormulas": [
+        {
+          "title": "Vector of Target Magnitude m",
+          "latex": "\\mathbf{r} = m\\hat{\\mathbf{v}} = \\frac{m}{|\\mathbf{v}|}\\mathbf{v}",
+          "note": "Use -m v̂ when asked for the opposite direction."
+        },
+        {
+          "title": "Unit Vector Check",
+          "latex": "a\\mathbf{i} + b\\mathbf{j} \\text{ is a unit vector} \\iff a^2 + b^2 = 1",
+          "note": "Useful for quick verification in MCQs."
+        }
+      ],
+      "solvedExamples": [
+        {
+          "id": "ch6_t3_ex1",
+          "title": "Solved Example 1: Finding a Unit Vector",
+          "problemText": "Find the unit vector in the direction of w = 9i - 12j.",
+          "hint": "Find |w| = √(9² + (-12)²) first, then divide each component by |w|.",
+          "whyMethod": "Dividing by |w| guarantees the resulting vector has length |w|/|w| = 1.",
+          "steps": [
+            {
+              "label": "Step 1 · Compute magnitude |w|",
+              "explanation": "Calculate √(81 + 144).",
+              "mathLatex": "|\\mathbf{w}| = \\sqrt{9^2 + (-12)^2} = \\sqrt{225} = 15"
+            },
+            {
+              "label": "Step 2 · Divide w by 15 and simplify fractions",
+              "explanation": "9/15 = 3/5 and 12/15 = 4/5.",
+              "mathLatex": "\\hat{\\mathbf{w}} = \\frac{9}{15}\\mathbf{i} - \\frac{12}{15}\\mathbf{j} = \\frac{3}{5}\\mathbf{i} - \\frac{4}{5}\\mathbf{j}"
+            }
+          ],
+          "finalAnswerLatex": "\\hat{\\mathbf{w}} = \\frac{3}{5}\\mathbf{i} - \\frac{4}{5}\\mathbf{j}"
+        },
+        {
+          "id": "ch6_t3_ex2",
+          "title": "Solved Example 2: Scaling to Magnitude 26",
+          "problemText": "Find a vector of magnitude 26 in the direction of v = -5i + 12j.",
+          "hint": "Compute |v| = 13, find v̂, then multiply by 26.",
+          "whyMethod": "Scaling v̂ by 26 multiplies length 1 by 26 while keeping direction unchanged.",
+          "steps": [
+            {
+              "label": "Step 1 · Find unit vector v̂",
+              "explanation": "|v| = √(25 + 144) = 13.",
+              "mathLatex": "\\hat{\\mathbf{v}} = -\\frac{5}{13}\\mathbf{i} + \\frac{12}{13}\\mathbf{j}"
+            },
+            {
+              "label": "Step 2 · Multiply by 26",
+              "explanation": "26 / 13 = 2.",
+              "mathLatex": "26\\hat{\\mathbf{v}} = 26\\left(-\\frac{5}{13}\\mathbf{i} + \\frac{12}{13}\\mathbf{j}\\right) = -10\\mathbf{i} + 24\\mathbf{j}"
+            }
+          ],
+          "finalAnswerLatex": "-10\\mathbf{i} + 24\\mathbf{j}"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "mistake": "Dividing by the sum |x| + |y| instead of the Euclidean magnitude √(x² + y²).",
+          "wrongLatex": "\\hat{\\mathbf{v}} = \\frac{3\\mathbf{i} + 4\\mathbf{j}}{3 + 4} = \\frac{3}{7}\\mathbf{i} + \\frac{4}{7}\\mathbf{j}",
+          "correction": "Always divide by √(x² + y²), which gives √(9 + 16) = 5.",
+          "rightLatex": "\\hat{\\mathbf{v}} = \\frac{3}{5}\\mathbf{i} + \\frac{4}{5}\\mathbf{j}"
+        }
+      ],
+      "conceptCheck": {
+        "id": "ch6_t3_cc",
+        "prompt": "Which of the following is a unit vector?",
+        "hint": "Check which pair satisfies a² + b² = 1.",
+        "options": [
+          {"id": "a", "label": "(5/13)i - (12/13)j", "latex": "\\frac{5}{13}\\mathbf{i} - \\frac{12}{13}\\mathbf{j}"},
+          {"id": "b", "label": "(5/17)i - (12/17)j", "latex": "\\frac{5}{17}\\mathbf{i} - \\frac{12}{17}\\mathbf{j}"},
+          {"id": "c", "label": "5i - 12j", "latex": "5\\mathbf{i} - 12\\mathbf{j}"},
+          {"id": "d", "label": "(1/2)i - (1/2)j", "latex": "\\frac{1}{2}\\mathbf{i} - \\frac{1}{2}\\mathbf{j}"}
+        ],
+        "correctOptionId": "a",
+        "explanation": "(5/13)² + (-12/13)² = 25/169 + 144/169 = 169/169 = 1."
+      }
+    }
+  ],
+  "interactiveExercises": [
+    {
+      "id": "ch6_ex_1",
+      "sectionRef": "Section 6.2",
+      "exerciseAlignment": "Exercise 6.1",
+      "difficulty": "Easy",
+      "prompt": "Given P(2, -5) and Q(-4, 3), find displacement vector PQ in component form:",
+      "hint": "Subtract P from Q: (-4 - 2)i + (3 - (-5))j.",
+      "options": [
+        {"id": "a", "label": "6i - 8j", "latex": "6\\mathbf{i} - 8\\mathbf{j}"},
+        {"id": "b", "label": "-6i + 8j", "latex": "-6\\mathbf{i} + 8\\mathbf{j}"},
+        {"id": "c", "label": "-2i - 2j", "latex": "-2\\mathbf{i} - 2\\mathbf{j}"},
+        {"id": "d", "label": "-6i - 2j", "latex": "-6\\mathbf{i} - 2\\mathbf{j}"}
+      ],
+      "correctOptionId": "b",
+      "solutionSteps": [
+        {
+          "label": "Step 1 · Apply PQ = OQ - OP",
+          "explanation": "Subtract x and y coordinates of P from Q.",
+          "mathLatex": "\\overrightarrow{PQ} = (-4 - 2)\\mathbf{i} + (3 - (-5))\\mathbf{j} = -6\\mathbf{i} + 8\\mathbf{j}"
+        }
+      ],
+      "finalAnswerLatex": "-6\\mathbf{i} + 8\\mathbf{j}"
+    },
+    {
+      "id": "ch6_ex_2",
+      "sectionRef": "Section 6.2",
+      "exerciseAlignment": "Exercise 6.1",
+      "difficulty": "Easy",
+      "prompt": "Find the magnitude of r = -6i + 8j:",
+      "promptLatex": "|{-6\\mathbf{i} + 8\\mathbf{j}}|",
+      "hint": "Compute √((-6)² + 8²).",
+      "options": [
+        {"id": "a", "label": "2", "latex": "2"},
+        {"id": "b", "label": "10", "latex": "10"},
+        {"id": "c", "label": "14", "latex": "14"},
+        {"id": "d", "label": "100", "latex": "100"}
+      ],
+      "correctOptionId": "b",
+      "solutionSteps": [
+        {
+          "label": "Step 1 · Apply Pythagorean norm",
+          "explanation": "Square both components and take the square root.",
+          "mathLatex": "\\sqrt{(-6)^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10"
+        }
+      ],
+      "finalAnswerLatex": "10"
+    },
+    {
+      "id": "ch6_ex_3",
+      "sectionRef": "Section 6.4",
+      "exerciseAlignment": "Exercise 6.2",
+      "difficulty": "Medium",
+      "prompt": "If u = i + 4j and v = 3i - 2j, evaluate 4u - v:",
+      "hint": "Compute 4u = 4i + 16j, then subtract (3i - 2j).",
+      "options": [
+        {"id": "a", "label": "i + 14j", "latex": "\\mathbf{i} + 14\\mathbf{j}"},
+        {"id": "b", "label": "i + 18j", "latex": "\\mathbf{i} + 18\\mathbf{j}"},
+        {"id": "c", "label": "7i + 14j", "latex": "7\\mathbf{i} + 14\\mathbf{j}"},
+        {"id": "d", "label": "-i + 18j", "latex": "-\\mathbf{i} + 18\\mathbf{j}"}
+      ],
+      "correctOptionId": "b",
+      "solutionSteps": [
+        {
+          "label": "Step 1 · Multiply u by 4",
+          "explanation": "4(i + 4j) = 4i + 16j.",
+          "mathLatex": "4\\mathbf{u} = 4\\mathbf{i} + 16\\mathbf{j}"
+        },
+        {
+          "label": "Step 2 · Subtract v",
+          "explanation": "(4 - 3)i + (16 - (-2))j.",
+          "mathLatex": "4\\mathbf{u} - \\mathbf{v} = \\mathbf{i} + 18\\mathbf{j}"
+        }
+      ],
+      "finalAnswerLatex": "\\mathbf{i} + 18\\mathbf{j}"
+    },
+    {
+      "id": "ch6_ex_4",
+      "sectionRef": "Section 6.5",
+      "exerciseAlignment": "Exercise 6.2",
+      "difficulty": "Medium",
+      "prompt": "Find the unit vector in the direction of a = 15i + 8j:",
+      "hint": "Compute |a| = √(15² + 8²) = √289 = 17.",
+      "options": [
+        {"id": "a", "label": "(15/17)i + (8/17)j", "latex": "\\frac{15}{17}\\mathbf{i} + \\frac{8}{17}\\mathbf{j}"},
+        {"id": "b", "label": "(15/23)i + (8/23)j", "latex": "\\frac{15}{23}\\mathbf{i} + \\frac{8}{23}\\mathbf{j}"},
+        {"id": "c", "label": "(8/17)i + (15/17)j", "latex": "\\frac{8}{17}\\mathbf{i} + \\frac{15}{17}\\mathbf{j}"},
+        {"id": "d", "label": "(15/17)i - (8/17)j", "latex": "\\frac{15}{17}\\mathbf{i} - \\frac{8}{17}\\mathbf{j}"}
+      ],
+      "correctOptionId": "a",
+      "solutionSteps": [
+        {
+          "label": "Step 1 · Find |a|",
+          "explanation": "15² + 8² = 225 + 64 = 289 = 17².",
+          "mathLatex": "|\\mathbf{a}| = 17"
+        },
+        {
+          "label": "Step 2 · Divide by 17",
+          "explanation": "Divide both components by 17.",
+          "mathLatex": "\\hat{\\mathbf{a}} = \\frac{15}{17}\\mathbf{i} + \\frac{8}{17}\\mathbf{j}"
+        }
+      ],
+      "finalAnswerLatex": "\\frac{15}{17}\\mathbf{i} + \\frac{8}{17}\\mathbf{j}"
+    },
+    {
+      "id": "ch6_ex_5",
+      "sectionRef": "Section 6.5",
+      "exerciseAlignment": "Exercise 6.2 · Review Ex 6 (Q5)",
+      "difficulty": "Board Standard",
+      "prompt": "Find a vector of magnitude 25 in the direction OPPOSITE to b = 3i - 4j:",
+      "hint": "Find b̂ first (|b| = 5), then multiply by -25 for the opposite direction.",
+      "options": [
+        {"id": "a", "label": "15i - 20j", "latex": "15\\mathbf{i} - 20\\mathbf{j}"},
+        {"id": "b", "label": "-15i + 20j", "latex": "-15\\mathbf{i} + 20\\mathbf{j}"},
+        {"id": "c", "label": "-15i - 20j", "latex": "-15\\mathbf{i} - 20\\mathbf{j}"},
+        {"id": "d", "label": "-75i + 100j", "latex": "-75\\mathbf{i} + 100\\mathbf{j}"}
+      ],
+      "correctOptionId": "b",
+      "solutionSteps": [
+        {
+          "label": "Step 1 · Compute unit vector b̂",
+          "explanation": "|b| = √(3² + (-4)²) = 5.",
+          "mathLatex": "\\hat{\\mathbf{b}} = \\frac{3}{5}\\mathbf{i} - \\frac{4}{5}\\mathbf{j}"
+        },
+        {
+          "label": "Step 2 · Scale by -25",
+          "explanation": "Negative sign reverses the direction.",
+          "mathLatex": "-25\\hat{\\mathbf{b}} = -25\\left(\\frac{3}{5}\\mathbf{i} - \\frac{4}{5}\\mathbf{j}\\right) = -15\\mathbf{i} + 20\\mathbf{j}"
+        }
+      ],
+      "finalAnswerLatex": "-15\\mathbf{i} + 20\\mathbf{j}"
+    }
+  ],
+  "revisionSummary": {
+    "keyTakeaways": [
+      "Position vector of P(x, y) is OP = xi + yj, and displacement AB = OB - OA.",
+      "Magnitude is |xi + yj| = √(x² + y²); equal vectors have identical i and j coefficients.",
+      "Addition, subtraction, and scalar multiplication work component-by-component.",
+      "Unit vector v̂ = v / |v| has length 1; scale by m (or -m for opposite direction) for length m."
+    ],
+    "examChecklist": [
+      "Complete all problems in Exercise 6.1 and Exercise 6.2.",
+      "Review Questions 1 (i–vi), 2, 3, 4, and 5 of Review Exercise 6.",
+      "Skip Sections 6.6–6.7, Exercise 6.3, and Review Ex 6 Q1 (vii) & Q6–Q10 per ALP."
+    ]
+  }
+}

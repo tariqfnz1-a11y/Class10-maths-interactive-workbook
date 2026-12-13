@@ -1,0 +1,1861 @@
+[
+  {
+    "id": "u4_mcq_1",
+    "unit": 4,
+    "sectionRef": "Section 4.1",
+    "exerciseAlignment": "Exercise 4.1 · Review Ex 4 (Q1)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Easy",
+    "prompt": "If f(x) = 3x² - 2x + 5, what is the value of f(-1)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "6",
+        "latex": "6"
+      },
+      {
+        "id": "b",
+        "text": "10",
+        "latex": "10"
+      },
+      {
+        "id": "c",
+        "text": "0",
+        "latex": "0"
+      },
+      {
+        "id": "d",
+        "text": "4",
+        "latex": "4"
+      }
+    ],
+    "correctOptionId": "b",
+    "hint": "Substitute x = -1 using brackets: (-1)² = +1 and -2(-1) = +2.",
+    "markingScheme": [
+      {
+        "stepLabel": "Evaluate f(-1)",
+        "marks": 1,
+        "explanation": "Substitute x = -1 into the polynomial rule.",
+        "mathLatex": "f(-1) = 3(-1)^2 - 2(-1) + 5 = 3 + 2 + 5 = 10"
+      }
+    ],
+    "finalAnswerLatex": "10"
+  },
+  {
+    "id": "u4_mcq_2",
+    "unit": 4,
+    "sectionRef": "Section 4.2",
+    "exerciseAlignment": "Exercise 4.1 · Review Ex 4 (Q1)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Easy",
+    "prompt": "What is the domain of the real function f(x) = √(2x - 8)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "[4, ∞)",
+        "latex": "[4, \\infty)"
+      },
+      {
+        "id": "b",
+        "text": "(4, ∞)",
+        "latex": "(4, \\infty)"
+      },
+      {
+        "id": "c",
+        "text": "(-∞, 4]",
+        "latex": "(-\\infty, 4]"
+      },
+      {
+        "id": "d",
+        "text": "ℝ \\ {4}",
+        "latex": "\\mathbb{R} \\setminus \\{4\\}"
+      }
+    ],
+    "correctOptionId": "a",
+    "hint": "Set the expression inside the square root ≥ 0.",
+    "markingScheme": [
+      {
+        "stepLabel": "Apply radical condition",
+        "marks": 1,
+        "explanation": "Solve 2x - 8 ≥ 0.",
+        "mathLatex": "2x - 8 \\ge 0 \\implies x \\ge 4 \\implies [4, \\infty)"
+      }
+    ],
+    "finalAnswerLatex": "[4, \\infty)"
+  },
+  {
+    "id": "u4_mcq_3",
+    "unit": 4,
+    "sectionRef": "Section 4.3",
+    "exerciseAlignment": "Exercise 4.1 & 4.2",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Medium",
+    "prompt": "Which graph passes the Vertical Line Test for a function but fails the Horizontal Line Test for invertibility on ℝ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "y = 2x - 5",
+        "latex": "y = 2x - 5"
+      },
+      {
+        "id": "b",
+        "text": "y = x³",
+        "latex": "y = x^3"
+      },
+      {
+        "id": "c",
+        "text": "y = x² + 3",
+        "latex": "y = x^2 + 3"
+      },
+      {
+        "id": "d",
+        "text": "x = y²",
+        "latex": "x = y^2"
+      }
+    ],
+    "correctOptionId": "c",
+    "hint": "Look for a curve symmetric about the y-axis where two x-values share the same y-value.",
+    "markingScheme": [
+      {
+        "stepLabel": "Check both tests",
+        "marks": 1,
+        "explanation": "y = x² + 3 is a function, but f(-1) = f(1) = 4, so horizontal lines y > 3 intersect twice.",
+        "mathLatex": "f(-1) = (-1)^2 + 3 = 4 = f(1)"
+      }
+    ],
+    "finalAnswerLatex": "y = x^2 + 3"
+  },
+  {
+    "id": "u4_mcq_4",
+    "unit": 4,
+    "sectionRef": "Section 4.4",
+    "exerciseAlignment": "Exercise 4.2 · Review Ex 4 (Q1)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Medium",
+    "prompt": "If f(x) = (x - 4) / 3, then f⁻¹(x) equals:",
+    "options": [
+      {
+        "id": "a",
+        "text": "3x + 4",
+        "latex": "3x + 4"
+      },
+      {
+        "id": "b",
+        "text": "3x - 4",
+        "latex": "3x - 4"
+      },
+      {
+        "id": "c",
+        "text": "3 / (x - 4)",
+        "latex": "\\frac{3}{x - 4}"
+      },
+      {
+        "id": "d",
+        "text": "(x + 4) / 3",
+        "latex": "\\frac{x + 4}{3}"
+      }
+    ],
+    "correctOptionId": "a",
+    "hint": "Set y = (x - 4)/3 and isolate x.",
+    "markingScheme": [
+      {
+        "stepLabel": "Invert rule",
+        "marks": 1,
+        "explanation": "Multiply by 3 and add 4.",
+        "mathLatex": "3y = x - 4 \\implies x = 3y + 4 \\implies f^{-1}(x) = 3x + 4"
+      }
+    ],
+    "finalAnswerLatex": "3x + 4"
+  },
+  {
+    "id": "u4_mcq_5",
+    "unit": 4,
+    "sectionRef": "Section 4.4",
+    "exerciseAlignment": "Exercise 4.2 · Review Ex 4 (Q7)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Board Standard",
+    "prompt": "If the point (5, -2) lies on the graph of an invertible function y = f(x), which point must lie on y = f⁻¹(x)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "(-5, 2)",
+        "latex": "(-5, 2)"
+      },
+      {
+        "id": "b",
+        "text": "(-2, 5)",
+        "latex": "(-2, 5)"
+      },
+      {
+        "id": "c",
+        "text": "(5, 2)",
+        "latex": "(5, 2)"
+      },
+      {
+        "id": "d",
+        "text": "(1/5, -1/2)",
+        "latex": "(\\tfrac{1}{5}, -\\tfrac{1}{2})"
+      }
+    ],
+    "correctOptionId": "b",
+    "hint": "Inverse functions reflect points across the line y = x, swapping coordinates.",
+    "markingScheme": [
+      {
+        "stepLabel": "Apply coordinate swap",
+        "marks": 1,
+        "explanation": "Since f(5) = -2, by definition f⁻¹(-2) = 5.",
+        "mathLatex": "(a, b) \\in f \\iff (b, a) \\in f^{-1}"
+      }
+    ],
+    "finalAnswerLatex": "(-2, 5)"
+  },
+  {
+    "id": "u4_sq_1",
+    "unit": 4,
+    "sectionRef": "Section 4.2",
+    "exerciseAlignment": "Exercise 4.1 · Review Ex 4 (Q2–Q4)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Find the domain and range of the function:",
+    "promptLatex": "f(x) = x^2 + 4, \\quad x \\in \\mathbb{R}",
+    "hint": "Remember that x² ≥ 0 for every real number x.",
+    "markingScheme": [
+      {
+        "stepLabel": "State Domain",
+        "marks": 1,
+        "explanation": "A polynomial function is defined for all real numbers.",
+        "mathLatex": "\\text{Dom}(f) = \\mathbb{R} = (-\\infty, \\infty)"
+      },
+      {
+        "stepLabel": "Determine Range",
+        "marks": 1,
+        "explanation": "Since x² ≥ 0, adding 4 gives x² + 4 ≥ 4.",
+        "mathLatex": "\\text{Range}(f) = [4, \\infty)"
+      }
+    ],
+    "finalAnswerLatex": "\\text{Dom}(f) = \\mathbb{R}, \\quad \\text{Range}(f) = [4, \\infty)"
+  },
+  {
+    "id": "u4_sq_2",
+    "unit": 4,
+    "sectionRef": "Section 4.2",
+    "exerciseAlignment": "Exercise 4.1 · Review Ex 4 (Q3)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "Find the domain of the rational function:",
+    "promptLatex": "g(x) = \\frac{3x - 1}{x^2 - 5x + 6}",
+    "hint": "Factor the denominator and exclude its roots from ℝ.",
+    "markingScheme": [
+      {
+        "stepLabel": "Factor denominator",
+        "marks": 1,
+        "explanation": "Set denominator equal to zero to find excluded values.",
+        "mathLatex": "x^2 - 5x + 6 = (x - 2)(x - 3) = 0 \\implies x = 2, 3"
+      },
+      {
+        "stepLabel": "Write domain",
+        "marks": 1,
+        "explanation": "Exclude 2 and 3 from ℝ.",
+        "mathLatex": "\\text{Dom}(g) = \\mathbb{R} \\setminus \\{2, 3\\}"
+      }
+    ],
+    "finalAnswerLatex": "\\mathbb{R} \\setminus \\{2, 3\\}"
+  },
+  {
+    "id": "u4_sq_3",
+    "unit": 4,
+    "sectionRef": "Section 4.2",
+    "exerciseAlignment": "Exercise 4.1",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "For f(x) = 3x² - 4, evaluate and simplify:",
+    "promptLatex": "\\frac{f(2 + h) - f(2)}{h}, \\quad h \\neq 0",
+    "hint": "Compute f(2 + h) and f(2) first, then factor out h.",
+    "markingScheme": [
+      {
+        "stepLabel": "Expand f(2 + h) - f(2)",
+        "marks": 1,
+        "explanation": "f(2) = 8 and f(2 + h) = 3(4 + 4h + h²) - 4 = 3h² + 12h + 8.",
+        "mathLatex": "f(2 + h) - f(2) = (3h^2 + 12h + 8) - 8 = 3h^2 + 12h"
+      },
+      {
+        "stepLabel": "Divide by h",
+        "marks": 1,
+        "explanation": "Cancel h (since h ≠ 0).",
+        "mathLatex": "\\frac{h(3h + 12)}{h} = 3h + 12"
+      }
+    ],
+    "finalAnswerLatex": "3h + 12"
+  },
+  {
+    "id": "u4_sq_4",
+    "unit": 4,
+    "sectionRef": "Section 4.4",
+    "exerciseAlignment": "Exercise 4.2 · Review Ex 4 (Q7)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Find the inverse function f⁻¹(x) and evaluate f⁻¹(14) for:",
+    "promptLatex": "f(x) = 4x - 6",
+    "hint": "Solve y = 4x - 6 for x, then swap x and y.",
+    "markingScheme": [
+      {
+        "stepLabel": "Derive f⁻¹(x)",
+        "marks": 1,
+        "explanation": "Isolate x from y = 4x - 6.",
+        "mathLatex": "x = \\frac{y + 6}{4} \\implies f^{-1}(x) = \\frac{x + 6}{4}"
+      },
+      {
+        "stepLabel": "Evaluate f⁻¹(14)",
+        "marks": 1,
+        "explanation": "Substitute x = 14.",
+        "mathLatex": "f^{-1}(14) = \\frac{14 + 6}{4} = \\frac{20}{4} = 5"
+      }
+    ],
+    "finalAnswerLatex": "f^{-1}(x) = \\frac{x + 6}{4}, \\quad f^{-1}(14) = 5"
+  },
+  {
+    "id": "u4_sq_5",
+    "unit": 4,
+    "sectionRef": "Section 4.3",
+    "exerciseAlignment": "Exercise 4.1 & 4.2 · Review Ex 4 (Q6)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Board Standard",
+    "prompt": "Determine the vertex, axis of symmetry, and range of the standard graph:",
+    "promptLatex": "f(x) = |x - 3| + 2",
+    "hint": "The corner occurs where the expression inside the absolute value equals zero.",
+    "markingScheme": [
+      {
+        "stepLabel": "Vertex and axis of symmetry",
+        "marks": 1,
+        "explanation": "Set x - 3 = 0 to get x = 3 and y = 2.",
+        "mathLatex": "\\text{Vertex} = (3, 2), \\quad \\text{Axis: } x = 3"
+      },
+      {
+        "stepLabel": "Range",
+        "marks": 1,
+        "explanation": "Since |x - 3| ≥ 0, f(x) ≥ 2.",
+        "mathLatex": "\\text{Range}(f) = [2, \\infty)"
+      }
+    ],
+    "finalAnswerLatex": "\\text{Vertex } (3, 2), \\; \\text{Axis } x = 3, \\; \\text{Range } [2, \\infty)"
+  },
+  {
+    "id": "u4_lq_1",
+    "unit": 4,
+    "sectionRef": "Section 4.4",
+    "exerciseAlignment": "Exercise 4.2 · Review Ex 4 (Q8)",
+    "format": "LongQuestion",
+    "marks": 4,
+    "difficulty": "Board Standard",
+    "prompt": "Let g(x) = (2x + 1)/(x - 3) for x ≠ 3. (a) Find g⁻¹(x). (b) State the domain and range of g⁻¹. (c) Verify that g(g⁻¹(5)) = 5.",
+    "promptLatex": "g(x) = \\frac{2x + 1}{x - 3}, \\quad x \\neq 3",
+    "hint": "Cross-multiply y(x - 3) = 2x + 1 and collect x-terms on one side.",
+    "markingScheme": [
+      {
+        "stepLabel": "Set up and collect x-terms",
+        "marks": 1,
+        "explanation": "Write y = (2x + 1)/(x - 3) and expand.",
+        "mathLatex": "xy - 3y = 2x + 1 \\implies x(y - 2) = 3y + 1"
+      },
+      {
+        "stepLabel": "Write g⁻¹(x)",
+        "marks": 1,
+        "explanation": "Divide by (y - 2) and replace y with x.",
+        "mathLatex": "g^{-1}(x) = \\frac{3x + 1}{x - 2}"
+      },
+      {
+        "stepLabel": "State domain and range of g⁻¹",
+        "marks": 1,
+        "explanation": "Denominator x - 2 ≠ 0 gives domain; range equals domain of g.",
+        "mathLatex": "\\text{Dom}(g^{-1}) = \\mathbb{R} \\setminus \\{2\\}, \\quad \\text{Range}(g^{-1}) = \\mathbb{R} \\setminus \\{3\\}"
+      },
+      {
+        "stepLabel": "Verify g(g⁻¹(5)) = 5",
+        "marks": 1,
+        "explanation": "Compute g⁻¹(5) = 16/3 and plug into g.",
+        "mathLatex": "g^{-1}(5) = \\frac{16}{3}; \\quad g\\!\\left(\\frac{16}{3}\\right) = \\frac{\\frac{32}{3} + 1}{\\frac{16}{3} - 3} = \\frac{35/3}{7/3} = 5"
+      }
+    ],
+    "finalAnswerLatex": "g^{-1}(x) = \\frac{3x + 1}{x - 2}, \\; x \\neq 2"
+  },
+  {
+    "id": "u4_lq_2",
+    "unit": 4,
+    "sectionRef": "Sections 4.3–4.4",
+    "exerciseAlignment": "Exercise 4.2",
+    "format": "LongQuestion",
+    "marks": 4,
+    "difficulty": "Board Standard",
+    "prompt": "Consider f(x) = √(x - 1) + 2 on its natural domain. (a) Find the domain and range of f. (b) Find f⁻¹(x) and state the domain of f⁻¹.",
+    "promptLatex": "f(x) = \\sqrt{x - 1} + 2",
+    "hint": "Remember that the domain of f⁻¹ equals the range of f.",
+    "markingScheme": [
+      {
+        "stepLabel": "Domain and range of f",
+        "marks": 1,
+        "explanation": "x - 1 ≥ 0 gives x ≥ 1; √(x - 1) ≥ 0 gives f(x) ≥ 2.",
+        "mathLatex": "\\text{Dom}(f) = [1, \\infty), \\quad \\text{Range}(f) = [2, \\infty)"
+      },
+      {
+        "stepLabel": "Isolate √(x - 1)",
+        "marks": 1,
+        "explanation": "Subtract 2 from y = √(x - 1) + 2.",
+        "mathLatex": "y - 2 = \\sqrt{x - 1} \\quad (y \\ge 2)"
+      },
+      {
+        "stepLabel": "Square and solve for x",
+        "marks": 1,
+        "explanation": "Square both sides and add 1.",
+        "mathLatex": "(y - 2)^2 = x - 1 \\implies x = (y - 2)^2 + 1"
+      },
+      {
+        "stepLabel": "Write f⁻¹(x) with domain",
+        "marks": 1,
+        "explanation": "Restrict domain of f⁻¹ to Range(f) = [2, ∞).",
+        "mathLatex": "f^{-1}(x) = (x - 2)^2 + 1, \\quad \\text{Dom}(f^{-1}) = [2, \\infty)"
+      }
+    ],
+    "finalAnswerLatex": "f^{-1}(x) = (x - 2)^2 + 1, \\; x \\ge 2"
+  },
+  {
+    "id": "u5_mcq_1",
+    "unit": 5,
+    "sectionRef": "Section 5.1",
+    "exerciseAlignment": "Exercise 5.1 · Review Ex 5 (Q1 i)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Easy",
+    "prompt": "In lowest terms, (x² - 9) / (x² + 5x + 6) equals (for x ≠ -2, -3):",
+    "options": [
+      {
+        "id": "a",
+        "text": "(x - 3) / (x + 2)",
+        "latex": "\\frac{x - 3}{x + 2}"
+      },
+      {
+        "id": "b",
+        "text": "(x + 3) / (x + 2)",
+        "latex": "\\frac{x + 3}{x + 2}"
+      },
+      {
+        "id": "c",
+        "text": "(x - 3) / (x - 2)",
+        "latex": "\\frac{x - 3}{x - 2}"
+      },
+      {
+        "id": "d",
+        "text": "-3 / (5x + 6)",
+        "latex": "\\frac{-3}{5x + 6}"
+      }
+    ],
+    "correctOptionId": "a",
+    "hint": "Factor numerator as (x - 3)(x + 3) and denominator as (x + 2)(x + 3).",
+    "markingScheme": [
+      {
+        "stepLabel": "Factor and cancel",
+        "marks": 1,
+        "explanation": "Cancel common factor (x + 3).",
+        "mathLatex": "\\frac{(x - 3)(x + 3)}{(x + 2)(x + 3)} = \\frac{x - 3}{x + 2}"
+      }
+    ],
+    "finalAnswerLatex": "\\frac{x - 3}{x + 2}"
+  },
+  {
+    "id": "u5_mcq_2",
+    "unit": 5,
+    "sectionRef": "Section 5.1",
+    "exerciseAlignment": "Exercise 5.1 · Review Ex 5 (Q1 ii)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Easy",
+    "prompt": "For a ≠ b, what is the value of (a - b) / (b - a)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1",
+        "latex": "1"
+      },
+      {
+        "id": "b",
+        "text": "-1",
+        "latex": "-1"
+      },
+      {
+        "id": "c",
+        "text": "0",
+        "latex": "0"
+      },
+      {
+        "id": "d",
+        "text": "a + b",
+        "latex": "a + b"
+      }
+    ],
+    "correctOptionId": "b",
+    "hint": "Factor -1 out of (b - a).",
+    "markingScheme": [
+      {
+        "stepLabel": "Factor -1",
+        "marks": 1,
+        "explanation": "b - a = -(a - b).",
+        "mathLatex": "\\frac{a - b}{-(a - b)} = -1"
+      }
+    ],
+    "finalAnswerLatex": "-1"
+  },
+  {
+    "id": "u5_mcq_3",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "exerciseAlignment": "Exercise 5.2 · Review Ex 5 (Q1 iii)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Medium",
+    "prompt": "What is the simplified sum 3/(x - 2) + 5/(x + 2)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "8 / (x² - 4)",
+        "latex": "\\frac{8}{x^2 - 4}"
+      },
+      {
+        "id": "b",
+        "text": "(8x - 4) / (x² - 4)",
+        "latex": "\\frac{8x - 4}{x^2 - 4}"
+      },
+      {
+        "id": "c",
+        "text": "(8x + 4) / (x² - 4)",
+        "latex": "\\frac{8x + 4}{x^2 - 4}"
+      },
+      {
+        "id": "d",
+        "text": "(8x - 16) / (x² - 4)",
+        "latex": "\\frac{8x - 16}{x^2 - 4}"
+      }
+    ],
+    "correctOptionId": "b",
+    "hint": "Combine over LCD (x - 2)(x + 2): 3(x + 2) + 5(x - 2).",
+    "markingScheme": [
+      {
+        "stepLabel": "Expand numerator",
+        "marks": 1,
+        "explanation": "3x + 6 + 5x - 10 = 8x - 4.",
+        "mathLatex": "\\frac{3(x + 2) + 5(x - 2)}{x^2 - 4} = \\frac{8x - 4}{x^2 - 4}"
+      }
+    ],
+    "finalAnswerLatex": "\\frac{8x - 4}{x^2 - 4}"
+  },
+  {
+    "id": "u5_mcq_4",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "exerciseAlignment": "Exercise 5.3 · Review Ex 5 (Q1 iv)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Medium",
+    "prompt": "Simplify (x² - 16)/(x² - 4) · (x + 2)/(x - 4) for x ≠ ±2, 4:",
+    "options": [
+      {
+        "id": "a",
+        "text": "(x + 4) / (x - 2)",
+        "latex": "\\frac{x + 4}{x - 2}"
+      },
+      {
+        "id": "b",
+        "text": "(x - 4) / (x + 2)",
+        "latex": "\\frac{x - 4}{x + 2}"
+      },
+      {
+        "id": "c",
+        "text": "(x + 4) / (x + 2)",
+        "latex": "\\frac{x + 4}{x + 2}"
+      },
+      {
+        "id": "d",
+        "text": "4",
+        "latex": "4"
+      }
+    ],
+    "correctOptionId": "a",
+    "hint": "Factor both differences of squares and cancel (x - 4) and (x + 2).",
+    "markingScheme": [
+      {
+        "stepLabel": "Factor and cancel",
+        "marks": 1,
+        "explanation": "[(x - 4)(x + 4) / ((x - 2)(x + 2))] · [(x + 2)/(x - 4)].",
+        "mathLatex": "\\frac{x + 4}{x - 2}"
+      }
+    ],
+    "finalAnswerLatex": "\\frac{x + 4}{x - 2}"
+  },
+  {
+    "id": "u5_mcq_5",
+    "unit": 5,
+    "sectionRef": "Section 5.3 (Retained Type i)",
+    "exerciseAlignment": "Exercise 5.4 Q1 (i–iii) · Review Ex 5 (Q1 v–vi)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Board Standard",
+    "prompt": "What is the real solution set of x⁴ - 10x² + 9 = 0?",
+    "options": [
+      {
+        "id": "a",
+        "text": "{1, 9}",
+        "latex": "\\{1, 9\\}"
+      },
+      {
+        "id": "b",
+        "text": "{±1, ±3}",
+        "latex": "\\{\\pm 1, \\pm 3\\}"
+      },
+      {
+        "id": "c",
+        "text": "{±1, ±9}",
+        "latex": "\\{\\pm 1, \\pm 9\\}"
+      },
+      {
+        "id": "d",
+        "text": "{1, 3}",
+        "latex": "\\{1, 3\\}"
+      }
+    ],
+    "correctOptionId": "b",
+    "hint": "Substitute y = x², solve y² - 10y + 9 = 0, then take square roots.",
+    "markingScheme": [
+      {
+        "stepLabel": "Substitute and solve",
+        "marks": 1,
+        "explanation": "(y - 1)(y - 9) = 0 gives x² = 1 or x² = 9.",
+        "mathLatex": "x = \\pm 1, \\; x = \\pm 3"
+      }
+    ],
+    "finalAnswerLatex": "\\{\\pm 1, \\pm 3\\}"
+  },
+  {
+    "id": "u5_sq_1",
+    "unit": 5,
+    "sectionRef": "Section 5.1",
+    "exerciseAlignment": "Exercise 5.1 · Review Ex 5 (Q2)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Reduce to lowest form (state excluded values):",
+    "promptLatex": "\\frac{x^3 - 8}{x^2 - 4}",
+    "hint": "Use a³ - b³ in the numerator and a² - b² in the denominator.",
+    "markingScheme": [
+      {
+        "stepLabel": "Factor numerator and denominator",
+        "marks": 1,
+        "explanation": "Apply difference of cubes and difference of squares.",
+        "mathLatex": "\\frac{(x - 2)(x^2 + 2x + 4)}{(x - 2)(x + 2)}"
+      },
+      {
+        "stepLabel": "Cancel common factor",
+        "marks": 1,
+        "explanation": "Cancel (x - 2) for x ≠ ±2.",
+        "mathLatex": "\\frac{x^2 + 2x + 4}{x + 2}, \\quad x \\neq \\pm 2"
+      }
+    ],
+    "finalAnswerLatex": "\\frac{x^2 + 2x + 4}{x + 2}, \\; x \\neq \\pm 2"
+  },
+  {
+    "id": "u5_sq_2",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "exerciseAlignment": "Exercise 5.2 · Review Ex 5 (Q3)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "Subtract and simplify:",
+    "promptLatex": "\\frac{2x}{x^2 - 1} - \\frac{1}{x - 1}",
+    "hint": "Factor x² - 1 = (x - 1)(x + 1) to find the LCD.",
+    "markingScheme": [
+      {
+        "stepLabel": "Combine over LCD (x - 1)(x + 1)",
+        "marks": 1,
+        "explanation": "Multiply the second fraction by (x + 1)/(x + 1).",
+        "mathLatex": "\\frac{2x - (x + 1)}{(x - 1)(x + 1)} = \\frac{x - 1}{(x - 1)(x + 1)}"
+      },
+      {
+        "stepLabel": "Cancel (x - 1)",
+        "marks": 1,
+        "explanation": "Simplify for x ≠ ±1.",
+        "mathLatex": "\\frac{1}{x + 1}, \\quad x \\neq \\pm 1"
+      }
+    ],
+    "finalAnswerLatex": "\\frac{1}{x + 1}, \\; x \\neq \\pm 1"
+  },
+  {
+    "id": "u5_sq_3",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "exerciseAlignment": "Exercise 5.3",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "Simplify the division expression:",
+    "promptLatex": "\\frac{x^2 - 5x + 6}{x^2 - 9} \\div \\frac{x - 2}{x + 3}",
+    "hint": "Factor all quadratics and multiply by the reciprocal.",
+    "markingScheme": [
+      {
+        "stepLabel": "Factor and invert divisor",
+        "marks": 1,
+        "explanation": "x² - 5x + 6 = (x - 2)(x - 3) and x² - 9 = (x - 3)(x + 3).",
+        "mathLatex": "\\frac{(x - 2)(x - 3)}{(x - 3)(x + 3)} \\cdot \\frac{x + 3}{x - 2}"
+      },
+      {
+        "stepLabel": "Cancel all matching factors",
+        "marks": 1,
+        "explanation": "All factors cancel cleanly for x ≠ 2, 3, -3.",
+        "mathLatex": "1, \\quad x \\neq -3, 2, 3"
+      }
+    ],
+    "finalAnswerLatex": "1, \\; x \\neq -3, 2, 3"
+  },
+  {
+    "id": "u5_sq_4",
+    "unit": 5,
+    "sectionRef": "Section 5.3 (Retained Type i)",
+    "exerciseAlignment": "Exercise 5.4 Q1 (i–iii) · Review Ex 5 (Q4 i)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Find the solution set of:",
+    "promptLatex": "x^4 - 7x^2 + 12 = 0",
+    "hint": "Let y = x² and factor y² - 7y + 12 = 0.",
+    "markingScheme": [
+      {
+        "stepLabel": "Substitute y = x² and factor",
+        "marks": 1,
+        "explanation": "Factor into (y - 3)(y - 4) = 0.",
+        "mathLatex": "y^2 - 7y + 12 = 0 \\implies y = 3, 4"
+      },
+      {
+        "stepLabel": "Solve for x",
+        "marks": 1,
+        "explanation": "Take square roots of y = 3 and y = 4.",
+        "mathLatex": "x = \\pm\\sqrt{3}, \\; \\pm 2"
+      }
+    ],
+    "finalAnswerLatex": "\\{\\pm\\sqrt{3}, \\pm 2\\}"
+  },
+  {
+    "id": "u5_sq_5",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "exerciseAlignment": "Exercise 5.2 & 5.3",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Board Standard",
+    "prompt": "Perform the indicated operations and simplify:",
+    "promptLatex": "\\frac{x}{x + 2} + \\frac{4}{x^2 + 2x}",
+    "hint": "Factor x² + 2x = x(x + 2) to obtain the LCD.",
+    "markingScheme": [
+      {
+        "stepLabel": "Combine over LCD x(x + 2)",
+        "marks": 1,
+        "explanation": "Multiply first fraction top and bottom by x.",
+        "mathLatex": "\\frac{x^2 + 4}{x(x + 2)}"
+      },
+      {
+        "stepLabel": "Verify irreducibility and restrictions",
+        "marks": 1,
+        "explanation": "x² + 4 has no linear real factors; exclude x = 0, -2.",
+        "mathLatex": "\\frac{x^2 + 4}{x(x + 2)}, \\quad x \\neq 0, -2"
+      }
+    ],
+    "finalAnswerLatex": "\\frac{x^2 + 4}{x(x + 2)}, \\; x \\neq 0, -2"
+  },
+  {
+    "id": "u5_lq_1",
+    "unit": 5,
+    "sectionRef": "Section 5.3 (Retained Type i)",
+    "exerciseAlignment": "Exercise 5.4 Q1 (i–iii) · Review Ex 5 (Q4 ii)",
+    "format": "LongQuestion",
+    "marks": 4,
+    "difficulty": "Board Standard",
+    "prompt": "Solve the quadratic-reducible Type (i) equation completely over ℝ:",
+    "promptLatex": "3x^4 - 14x^2 + 8 = 0",
+    "hint": "Substitute y = x² to get 3y² - 14y + 8 = 0, then split the middle term (-12y - 2y).",
+    "markingScheme": [
+      {
+        "stepLabel": "Transform via y = x²",
+        "marks": 1,
+        "explanation": "Rewrite x⁴ as (x²)².",
+        "mathLatex": "3y^2 - 14y + 8 = 0"
+      },
+      {
+        "stepLabel": "Factor quadratic",
+        "marks": 1,
+        "explanation": "3y² - 12y - 2y + 8 = 3y(y - 4) - 2(y - 4) = 0.",
+        "mathLatex": "(3y - 2)(y - 4) = 0"
+      },
+      {
+        "stepLabel": "Find values of y",
+        "marks": 1,
+        "explanation": "Set each factor to zero.",
+        "mathLatex": "y = \\frac{2}{3} \\quad \\text{or} \\quad y = 4"
+      },
+      {
+        "stepLabel": "Back-substitute and state solution set",
+        "marks": 1,
+        "explanation": "Solve x² = 2/3 and x² = 4.",
+        "mathLatex": "x = \\pm\\sqrt{\\frac{2}{3}}, \\; \\pm 2 \\implies \\text{S.S.} = \\left\\{\\pm\\sqrt{\\frac{2}{3}}, \\pm 2\\right\\}"
+      }
+    ],
+    "finalAnswerLatex": "\\left\\{\\pm\\sqrt{\\frac{2}{3}}, \\pm 2\\right\\}"
+  },
+  {
+    "id": "u5_lq_2",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "exerciseAlignment": "Exercise 5.2 & 5.3",
+    "format": "LongQuestion",
+    "marks": 4,
+    "difficulty": "Board Standard",
+    "prompt": "Simplify the combined algebraic fraction expression to lowest terms:",
+    "promptLatex": "\\left(\\frac{1}{x - 2} + \\frac{1}{x + 2}\\right) \\div \\frac{2x}{x^2 - 4}",
+    "hint": "Add the two fractions inside the parentheses first, then multiply by the reciprocal of the divisor.",
+    "markingScheme": [
+      {
+        "stepLabel": "Add fractions inside brackets",
+        "marks": 1,
+        "explanation": "Use LCD (x - 2)(x + 2) = x² - 4.",
+        "mathLatex": "\\frac{(x + 2) + (x - 2)}{x^2 - 4}"
+      },
+      {
+        "stepLabel": "Simplify numerator",
+        "marks": 1,
+        "explanation": "Combine like terms inside numerator.",
+        "mathLatex": "\\frac{2x}{x^2 - 4}"
+      },
+      {
+        "stepLabel": "Multiply by reciprocal",
+        "marks": 1,
+        "explanation": "Invert the divisor 2x/(x² - 4).",
+        "mathLatex": "\\frac{2x}{x^2 - 4} \\cdot \\frac{x^2 - 4}{2x}"
+      },
+      {
+        "stepLabel": "Cancel common factors and state restrictions",
+        "marks": 1,
+        "explanation": "Both 2x and (x² - 4) cancel for x ≠ 0, ±2.",
+        "mathLatex": "1, \\quad x \\neq 0, \\pm 2"
+      }
+    ],
+    "finalAnswerLatex": "1, \\; x \\neq 0, \\pm 2"
+  },
+  {
+    "id": "u6_mcq_1",
+    "unit": 6,
+    "sectionRef": "Sections 6.1–6.2",
+    "exerciseAlignment": "Exercise 6.1 · Review Ex 6 (Q1 i)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Easy",
+    "prompt": "If P has coordinates (-5, 12), what is the magnitude of position vector OP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "7",
+        "latex": "7"
+      },
+      {
+        "id": "b",
+        "text": "13",
+        "latex": "13"
+      },
+      {
+        "id": "c",
+        "text": "17",
+        "latex": "17"
+      },
+      {
+        "id": "d",
+        "text": "√119",
+        "latex": "\\sqrt{119}"
+      }
+    ],
+    "correctOptionId": "b",
+    "hint": "Use |OP| = √(x² + y²).",
+    "markingScheme": [
+      {
+        "stepLabel": "Compute magnitude",
+        "marks": 1,
+        "explanation": "√((-5)² + 12²) = √(25 + 144) = √169.",
+        "mathLatex": "|\\overrightarrow{OP}| = 13"
+      }
+    ],
+    "finalAnswerLatex": "13"
+  },
+  {
+    "id": "u6_mcq_2",
+    "unit": 6,
+    "sectionRef": "Section 6.2",
+    "exerciseAlignment": "Exercise 6.1 · Review Ex 6 (Q1 ii)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Easy",
+    "prompt": "For A(1, -4) and B(5, -1), the displacement vector AB in component form is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "4i + 3j",
+        "latex": "4\\mathbf{i} + 3\\mathbf{j}"
+      },
+      {
+        "id": "b",
+        "text": "-4i - 3j",
+        "latex": "-4\\mathbf{i} - 3\\mathbf{j}"
+      },
+      {
+        "id": "c",
+        "text": "6i - 5j",
+        "latex": "6\\mathbf{i} - 5\\mathbf{j}"
+      },
+      {
+        "id": "d",
+        "text": "4i - 5j",
+        "latex": "4\\mathbf{i} - 5\\mathbf{j}"
+      }
+    ],
+    "correctOptionId": "a",
+    "hint": "Subtract A from B: (5 - 1)i + (-1 - (-4))j.",
+    "markingScheme": [
+      {
+        "stepLabel": "Compute OB - OA",
+        "marks": 1,
+        "explanation": "(5 - 1)i + (-1 + 4)j = 4i + 3j.",
+        "mathLatex": "\\overrightarrow{AB} = 4\\mathbf{i} + 3\\mathbf{j}"
+      }
+    ],
+    "finalAnswerLatex": "4\\mathbf{i} + 3\\mathbf{j}"
+  },
+  {
+    "id": "u6_mcq_3",
+    "unit": 6,
+    "sectionRef": "Sections 6.3–6.4",
+    "exerciseAlignment": "Exercise 6.1 & 6.2 · Review Ex 6 (Q1 iii–iv)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Medium",
+    "prompt": "If u = 3i - 4j and v = -2i + j, then 2u - 3v equals:",
+    "options": [
+      {
+        "id": "a",
+        "text": "12i - 11j",
+        "latex": "12\\mathbf{i} - 11\\mathbf{j}"
+      },
+      {
+        "id": "b",
+        "text": "i - 11j",
+        "latex": "\\mathbf{i} - 11\\mathbf{j}"
+      },
+      {
+        "id": "c",
+        "text": "12i - 5j",
+        "latex": "12\\mathbf{i} - 5\\mathbf{j}"
+      },
+      {
+        "id": "d",
+        "text": "0i - 5j",
+        "latex": "-5\\mathbf{j}"
+      }
+    ],
+    "correctOptionId": "a",
+    "hint": "Compute 2u = 6i - 8j and -3v = 6i - 3j, then add.",
+    "markingScheme": [
+      {
+        "stepLabel": "Linear combination",
+        "marks": 1,
+        "explanation": "(6 + 6)i + (-8 - 3)j.",
+        "mathLatex": "2\\mathbf{u} - 3\\mathbf{v} = 12\\mathbf{i} - 11\\mathbf{j}"
+      }
+    ],
+    "finalAnswerLatex": "12\\mathbf{i} - 11\\mathbf{j}"
+  },
+  {
+    "id": "u6_mcq_4",
+    "unit": 6,
+    "sectionRef": "Section 6.5",
+    "exerciseAlignment": "Exercise 6.2 · Review Ex 6 (Q1 v)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Medium",
+    "prompt": "Which vector is the unit vector in the direction of w = 8i - 6j?",
+    "options": [
+      {
+        "id": "a",
+        "text": "(4/5)i - (3/5)j",
+        "latex": "\\frac{4}{5}\\mathbf{i} - \\frac{3}{5}\\mathbf{j}"
+      },
+      {
+        "id": "b",
+        "text": "(8/14)i - (6/14)j",
+        "latex": "\\frac{8}{14}\\mathbf{i} - \\frac{6}{14}\\mathbf{j}"
+      },
+      {
+        "id": "c",
+        "text": "4i - 3j",
+        "latex": "4\\mathbf{i} - 3\\mathbf{j}"
+      },
+      {
+        "id": "d",
+        "text": "(3/5)i - (4/5)j",
+        "latex": "\\frac{3}{5}\\mathbf{i} - \\frac{4}{5}\\mathbf{j}"
+      }
+    ],
+    "correctOptionId": "a",
+    "hint": "First compute |w| = √(8² + (-6)²) = 10, then divide by 10.",
+    "markingScheme": [
+      {
+        "stepLabel": "Divide by |w| = 10",
+        "marks": 1,
+        "explanation": "(8/10)i - (6/10)j reduces to (4/5)i - (3/5)j.",
+        "mathLatex": "\\hat{\\mathbf{w}} = \\frac{4}{5}\\mathbf{i} - \\frac{3}{5}\\mathbf{j}"
+      }
+    ],
+    "finalAnswerLatex": "\\frac{4}{5}\\mathbf{i} - \\frac{3}{5}\\mathbf{j}"
+  },
+  {
+    "id": "u6_mcq_5",
+    "unit": 6,
+    "sectionRef": "Section 6.5",
+    "exerciseAlignment": "Exercise 6.2 · Review Ex 6 (Q1 vi)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Board Standard",
+    "prompt": "If k i + (4/5)j is a unit vector with k > 0, what is the value of k?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1/5",
+        "latex": "\\frac{1}{5}"
+      },
+      {
+        "id": "b",
+        "text": "3/5",
+        "latex": "\\frac{3}{5}"
+      },
+      {
+        "id": "c",
+        "text": "9/25",
+        "latex": "\\frac{9}{25}"
+      },
+      {
+        "id": "d",
+        "text": "4/5",
+        "latex": "\\frac{4}{5}"
+      }
+    ],
+    "correctOptionId": "b",
+    "hint": "Set k² + (4/5)² = 1.",
+    "markingScheme": [
+      {
+        "stepLabel": "Apply unit magnitude equation",
+        "marks": 1,
+        "explanation": "k² = 1 - 16/25 = 9/25, so k = 3/5 (since k > 0).",
+        "mathLatex": "k = \\sqrt{\\frac{9}{25}} = \\frac{3}{5}"
+      }
+    ],
+    "finalAnswerLatex": "\\frac{3}{5}"
+  },
+  {
+    "id": "u6_sq_1",
+    "unit": 6,
+    "sectionRef": "Sections 6.1–6.2",
+    "exerciseAlignment": "Exercise 6.1 · Review Ex 6 (Q2)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Find the values of scalars a and b if:",
+    "promptLatex": "(2a + 1)\\mathbf{i} + (b - 3)\\mathbf{j} = 7\\mathbf{i} + 4\\mathbf{j}",
+    "hint": "Two vectors in component form are equal if and only if their corresponding i and j coefficients are equal.",
+    "markingScheme": [
+      {
+        "stepLabel": "Equate i-components",
+        "marks": 1,
+        "explanation": "Solve 2a + 1 = 7.",
+        "mathLatex": "2a = 6 \\implies a = 3"
+      },
+      {
+        "stepLabel": "Equate j-components",
+        "marks": 1,
+        "explanation": "Solve b - 3 = 4.",
+        "mathLatex": "b = 7"
+      }
+    ],
+    "finalAnswerLatex": "a = 3, \\quad b = 7"
+  },
+  {
+    "id": "u6_sq_2",
+    "unit": 6,
+    "sectionRef": "Sections 6.2–6.3",
+    "exerciseAlignment": "Exercise 6.1 · Review Ex 6 (Q3)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Given P(-3, 2) and Q(1, 5), find vector PQ and its magnitude |PQ|.",
+    "hint": "PQ = OQ - OP.",
+    "markingScheme": [
+      {
+        "stepLabel": "Find PQ in component form",
+        "marks": 1,
+        "explanation": "Subtract coordinates of P from Q.",
+        "mathLatex": "\\overrightarrow{PQ} = (1 - (-3))\\mathbf{i} + (5 - 2)\\mathbf{j} = 4\\mathbf{i} + 3\\mathbf{j}"
+      },
+      {
+        "stepLabel": "Find magnitude",
+        "marks": 1,
+        "explanation": "Apply √(4² + 3²).",
+        "mathLatex": "|\\overrightarrow{PQ}| = \\sqrt{16 + 9} = 5"
+      }
+    ],
+    "finalAnswerLatex": "\\overrightarrow{PQ} = 4\\mathbf{i} + 3\\mathbf{j}, \\quad |\\overrightarrow{PQ}| = 5"
+  },
+  {
+    "id": "u6_sq_3",
+    "unit": 6,
+    "sectionRef": "Section 6.4",
+    "exerciseAlignment": "Exercise 6.2 · Review Ex 6 (Q4)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "If a = 2i - 3j and b = -i + 5j, find |3a - 2b|.",
+    "hint": "First express 3a - 2b in component form, then compute its magnitude.",
+    "markingScheme": [
+      {
+        "stepLabel": "Compute 3a - 2b",
+        "marks": 1,
+        "explanation": "(6i - 9j) - (-2i + 10j) = 8i - 19j.",
+        "mathLatex": "3\\mathbf{a} - 2\\mathbf{b} = 8\\mathbf{i} - 19\\mathbf{j}"
+      },
+      {
+        "stepLabel": "Compute magnitude",
+        "marks": 1,
+        "explanation": "√(8² + (-19)²) = √(64 + 361).",
+        "mathLatex": "|3\\mathbf{a} - 2\\mathbf{b}| = \\sqrt{425} = 5\\sqrt{17}"
+      }
+    ],
+    "finalAnswerLatex": "5\\sqrt{17}"
+  },
+  {
+    "id": "u6_sq_4",
+    "unit": 6,
+    "sectionRef": "Section 6.5",
+    "exerciseAlignment": "Exercise 6.2 · Review Ex 6 (Q5)",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "Find the unit vector in the direction of u = -6i + 8j.",
+    "hint": "Divide u by |u|.",
+    "markingScheme": [
+      {
+        "stepLabel": "Find |u|",
+        "marks": 1,
+        "explanation": "Calculate magnitude.",
+        "mathLatex": "|\\mathbf{u}| = \\sqrt{(-6)^2 + 8^2} = \\sqrt{36 + 64} = 10"
+      },
+      {
+        "stepLabel": "Write unit vector û",
+        "marks": 1,
+        "explanation": "Divide each component by 10 and simplify.",
+        "mathLatex": "\\hat{\\mathbf{u}} = -\\frac{3}{5}\\mathbf{i} + \\frac{4}{5}\\mathbf{j}"
+      }
+    ],
+    "finalAnswerLatex": "-\\frac{3}{5}\\mathbf{i} + \\frac{4}{5}\\mathbf{j}"
+  },
+  {
+    "id": "u6_sq_5",
+    "unit": 6,
+    "sectionRef": "Section 6.4",
+    "exerciseAlignment": "Exercise 6.2",
+    "format": "ShortQuestion",
+    "marks": 2,
+    "difficulty": "Board Standard",
+    "prompt": "Find the scalar m such that vectors u = 6i - 9j and v = 4i + m j are parallel.",
+    "hint": "Parallel vectors satisfy v = k u (or ratios of corresponding components are equal).",
+    "markingScheme": [
+      {
+        "stepLabel": "Set up scalar proportionality",
+        "marks": 1,
+        "explanation": "Compare i-components: 4 = 6k gives k = 2/3.",
+        "mathLatex": "\\frac{4}{6} = \\frac{m}{-9}"
+      },
+      {
+        "stepLabel": "Solve for m",
+        "marks": 1,
+        "explanation": "Multiply -9 by 2/3.",
+        "mathLatex": "m = -9 \\cdot \\frac{2}{3} = -6"
+      }
+    ],
+    "finalAnswerLatex": "m = -6"
+  },
+  {
+    "id": "u6_lq_1",
+    "unit": 6,
+    "sectionRef": "Sections 6.3–6.5",
+    "exerciseAlignment": "Exercise 6.2 · Review Ex 6 (Q5)",
+    "format": "LongQuestion",
+    "marks": 4,
+    "difficulty": "Board Standard",
+    "prompt": "Given u = 5i - 2j and v = 3i + 14j, let r = u + v. (a) Find r in component form. (b) Compute |r|. (c) Find the unit vector r̂. (d) Find a vector of magnitude 20 in the direction opposite to r.",
+    "hint": "Opposite direction means multiplying the unit vector by -20.",
+    "markingScheme": [
+      {
+        "stepLabel": "Find r = u + v",
+        "marks": 1,
+        "explanation": "Add corresponding components.",
+        "mathLatex": "\\mathbf{r} = (5 + 3)\\mathbf{i} + (-2 + 14)\\mathbf{j} = 8\\mathbf{i} + 12\\mathbf{j}"
+      },
+      {
+        "stepLabel": "Compute |r|",
+        "marks": 1,
+        "explanation": "Calculate √(8² + 12²).",
+        "mathLatex": "|\\mathbf{r}| = \\sqrt{64 + 144} = \\sqrt{208} = 4\\sqrt{13}"
+      },
+      {
+        "stepLabel": "Find unit vector r̂",
+        "marks": 1,
+        "explanation": "Divide r by 4√13.",
+        "mathLatex": "\\hat{\\mathbf{r}} = \\frac{8\\mathbf{i} + 12\\mathbf{j}}{4\\sqrt{13}} = \\frac{2}{\\sqrt{13}}\\mathbf{i} + \\frac{3}{\\sqrt{13}}\\mathbf{j}"
+      },
+      {
+        "stepLabel": "Scale by -20 for opposite direction",
+        "marks": 1,
+        "explanation": "Multiply r̂ by -20.",
+        "mathLatex": "-20\\hat{\\mathbf{r}} = -\\frac{40}{\\sqrt{13}}\\mathbf{i} - \\frac{60}{\\sqrt{13}}\\mathbf{j}"
+      }
+    ],
+    "finalAnswerLatex": "\\hat{\\mathbf{r}} = \\frac{2}{\\sqrt{13}}\\mathbf{i} + \\frac{3}{\\sqrt{13}}\\mathbf{j}, \\quad -20\\hat{\\mathbf{r}} = -\\frac{40}{\\sqrt{13}}\\mathbf{i} - \\frac{60}{\\sqrt{13}}\\mathbf{j}"
+  },
+  {
+    "id": "u6_lq_2",
+    "unit": 6,
+    "sectionRef": "Sections 6.2–6.5",
+    "exerciseAlignment": "Exercise 6.1 & 6.2",
+    "format": "LongQuestion",
+    "marks": 4,
+    "difficulty": "Board Standard",
+    "prompt": "Let A(1, 2), B(4, 6), and C(3, 10) be points in the plane. (a) Find vectors AB and AC. (b) Compute 2AB - AC. (c) Find a vector of magnitude 26 in the direction of AB + AC.",
+    "hint": "Compute AB = OB - OA and AC = OC - OA first, then normalize AB + AC before scaling by 26.",
+    "markingScheme": [
+      {
+        "stepLabel": "Find AB and AC",
+        "marks": 1,
+        "explanation": "Subtract position vectors from A(1, 2).",
+        "mathLatex": "\\overrightarrow{AB} = 3\\mathbf{i} + 4\\mathbf{j}, \\quad \\overrightarrow{AC} = 2\\mathbf{i} + 8\\mathbf{j}"
+      },
+      {
+        "stepLabel": "Compute 2AB - AC",
+        "marks": 1,
+        "explanation": "2(3i + 4j) - (2i + 8j) = (6 - 2)i + (8 - 8)j.",
+        "mathLatex": "2\\overrightarrow{AB} - \\overrightarrow{AC} = 4\\mathbf{i}"
+      },
+      {
+        "stepLabel": "Find AB + AC and its magnitude",
+        "marks": 1,
+        "explanation": "Add AB and AC, then compute √(5² + 12²).",
+        "mathLatex": "\\mathbf{s} = \\overrightarrow{AB} + \\overrightarrow{AC} = 5\\mathbf{i} + 12\\mathbf{j}, \\quad |\\mathbf{s}| = \\sqrt{25 + 144} = 13"
+      },
+      {
+        "stepLabel": "Scale unit vector by 26",
+        "marks": 1,
+        "explanation": "Multiply (5/13 i + 12/13 j) by 26.",
+        "mathLatex": "26\\hat{\\mathbf{s}} = 26\\left(\\frac{5}{13}\\mathbf{i} + \\frac{12}{13}\\mathbf{j}\\right) = 10\\mathbf{i} + 24\\mathbf{j}"
+      }
+    ],
+    "finalAnswerLatex": "2\\overrightarrow{AB} - \\overrightarrow{AC} = 4\\mathbf{i}; \\quad 26\\hat{\\mathbf{s}} = 10\\mathbf{i} + 24\\mathbf{j}"
+  },
+  {
+    "id": "u4_mcq_6",
+    "unit": 4,
+    "sectionRef": "Section 4.2",
+    "exerciseAlignment": "Exercise 4.1 · Review Ex 4 (Q1)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Easy",
+    "prompt": "If g(x) = (x + 5) / (x² - 9), which values must be excluded from the domain of g?",
+    "promptLatex": "g(x) = \\frac{x + 5}{x^2 - 9}",
+    "options": [
+      {
+        "id": "a",
+        "text": "{-5}",
+        "latex": "\\{-5\\}"
+      },
+      {
+        "id": "b",
+        "text": "{-3, 3}",
+        "latex": "\\{-3, 3\\}"
+      },
+      {
+        "id": "c",
+        "text": "{3}",
+        "latex": "\\{3\\}"
+      },
+      {
+        "id": "d",
+        "text": "{-5, -3, 3}",
+        "latex": "\\{-5, -3, 3\\}"
+      }
+    ],
+    "correctOptionId": "b",
+    "hint": "Set only the denominator x² - 9 equal to zero; a zero numerator is allowed.",
+    "markingScheme": [
+      {
+        "stepLabel": "Solve denominator = 0",
+        "marks": 1,
+        "explanation": "x² - 9 = (x - 3)(x + 3) = 0 gives x = -3 or x = 3.",
+        "mathLatex": "\\text{Excluded} = \\{-3, 3\\}"
+      }
+    ],
+    "finalAnswerLatex": "\\{-3, 3\\}"
+  },
+  {
+    "id": "u5_mcq_6",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "exerciseAlignment": "Exercise 5.2 · Review Ex 5 (Q1 iii)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Medium",
+    "prompt": "What is the Least Common Denominator (LCD) of 1/(x² - 9) and 1/(x² + 6x + 9)?",
+    "promptLatex": "\\frac{1}{x^2 - 9} \\quad \\text{and} \\quad \\frac{1}{x^2 + 6x + 9}",
+    "options": [
+      {
+        "id": "a",
+        "text": "(x - 3)(x + 3)",
+        "latex": "(x - 3)(x + 3)"
+      },
+      {
+        "id": "b",
+        "text": "(x - 3)(x + 3)²",
+        "latex": "(x - 3)(x + 3)^2"
+      },
+      {
+        "id": "c",
+        "text": "(x - 3)²(x + 3)²",
+        "latex": "(x - 3)^2(x + 3)^2"
+      },
+      {
+        "id": "d",
+        "text": "x² - 9",
+        "latex": "x^2 - 9"
+      }
+    ],
+    "correctOptionId": "b",
+    "hint": "Factor x² - 9 = (x - 3)(x + 3) and x² + 6x + 9 = (x + 3)², then take the highest power of each factor.",
+    "markingScheme": [
+      {
+        "stepLabel": "Build factored LCD",
+        "marks": 1,
+        "explanation": "Take (x - 3)^1 and (x + 3)^2.",
+        "mathLatex": "\\text{LCD} = (x - 3)(x + 3)^2"
+      }
+    ],
+    "finalAnswerLatex": "(x - 3)(x + 3)^2"
+  },
+  {
+    "id": "u6_mcq_6",
+    "unit": 6,
+    "sectionRef": "Section 6.2",
+    "exerciseAlignment": "Exercise 6.1 · Review Ex 6 (Q1 ii)",
+    "format": "MCQ",
+    "marks": 1,
+    "difficulty": "Medium",
+    "prompt": "If P(4, -3) and Q(-2, 5), what is the displacement vector QP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "-6i + 8j",
+        "latex": "-6\\mathbf{i} + 8\\mathbf{j}"
+      },
+      {
+        "id": "b",
+        "text": "6i - 8j",
+        "latex": "6\\mathbf{i} - 8\\mathbf{j}"
+      },
+      {
+        "id": "c",
+        "text": "2i + 2j",
+        "latex": "2\\mathbf{i} + 2\\mathbf{j}"
+      },
+      {
+        "id": "d",
+        "text": "-6i - 8j",
+        "latex": "-6\\mathbf{i} - 8\\mathbf{j}"
+      }
+    ],
+    "correctOptionId": "b",
+    "hint": "Notice the arrow points from Q to P: QP = OP - OQ.",
+    "markingScheme": [
+      {
+        "stepLabel": "Compute OP - OQ",
+        "marks": 1,
+        "explanation": "(4 - (-2))i + (-3 - 5)j = 6i - 8j.",
+        "mathLatex": "\\overrightarrow{QP} = 6\\mathbf{i} - 8\\mathbf{j}"
+      }
+    ],
+    "finalAnswerLatex": "6\\mathbf{i} - 8\\mathbf{j}"
+  },
+  {
+    "id": "u4_num_1",
+    "unit": 4,
+    "sectionRef": "Section 4.1",
+    "exerciseAlignment": "Exercise 4.1",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Evaluate f(-3) if f(x) = 2x² - 5x - 1.",
+    "promptLatex": "f(x) = 2x^2 - 5x - 1",
+    "numericAnswer": 32,
+    "numericTolerance": 0.005,
+    "numericDisplay": "32",
+    "hint": "Substitute x = -3 carefully: (-3)² = 9 and -5(-3) = +15.",
+    "markingScheme": [
+      {
+        "stepLabel": "Substitute x = -3",
+        "marks": 1,
+        "explanation": "Replace every x with (-3).",
+        "mathLatex": "f(-3) = 2(-3)^2 - 5(-3) - 1"
+      },
+      {
+        "stepLabel": "Simplify arithmetic",
+        "marks": 1,
+        "explanation": "Compute 18 + 15 - 1.",
+        "mathLatex": "f(-3) = 18 + 15 - 1 = 32"
+      }
+    ],
+    "finalAnswerLatex": "32"
+  },
+  {
+    "id": "u4_num_2",
+    "unit": 4,
+    "sectionRef": "Section 4.2",
+    "exerciseAlignment": "Exercise 4.1",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Find the smallest real number x in the domain of h(x) = √(4x + 14). Enter as a negative decimal or fraction.",
+    "promptLatex": "h(x) = \\sqrt{4x + 14}",
+    "numericAnswer": -3.5,
+    "numericTolerance": 0.005,
+    "numericDisplay": "-7/2 (or -3.5)",
+    "hint": "Solve 4x + 14 ≥ 0 for x.",
+    "markingScheme": [
+      {
+        "stepLabel": "Apply non-negative radical condition",
+        "marks": 1,
+        "explanation": "Set radicand ≥ 0.",
+        "mathLatex": "4x + 14 \\ge 0 \\implies 4x \\ge -14"
+      },
+      {
+        "stepLabel": "Find boundary value",
+        "marks": 1,
+        "explanation": "Divide by 4 and simplify.",
+        "mathLatex": "x \\ge -\\frac{7}{2} = -3.5"
+      }
+    ],
+    "finalAnswerLatex": "-\\frac{7}{2} = -3.5"
+  },
+  {
+    "id": "u4_num_3",
+    "unit": 4,
+    "sectionRef": "Section 4.3",
+    "exerciseAlignment": "Exercise 4.1 & 4.2",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "Find the minimum output value (y-coordinate of the vertex) of the parabola p(x) = x² - 6x + 4.",
+    "promptLatex": "p(x) = x^2 - 6x + 4",
+    "numericAnswer": -5,
+    "numericTolerance": 0.005,
+    "numericDisplay": "-5",
+    "hint": "Complete the square: x² - 6x + 4 = (x - 3)² - 5.",
+    "markingScheme": [
+      {
+        "stepLabel": "Complete the square",
+        "marks": 1,
+        "explanation": "Add and subtract (6/2)² = 9.",
+        "mathLatex": "p(x) = (x^2 - 6x + 9) - 9 + 4 = (x - 3)^2 - 5"
+      },
+      {
+        "stepLabel": "Read minimum y-value",
+        "marks": 1,
+        "explanation": "Since (x - 3)² ≥ 0, the minimum value is -5.",
+        "mathLatex": "\\min p(x) = -5"
+      }
+    ],
+    "finalAnswerLatex": "-5"
+  },
+  {
+    "id": "u4_num_4",
+    "unit": 4,
+    "sectionRef": "Section 4.4",
+    "exerciseAlignment": "Exercise 4.2",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "If f(x) = 4x + 7, calculate f⁻¹(-3). Enter your answer as a fraction or decimal.",
+    "promptLatex": "f(x) = 4x + 7, \\quad f^{-1}(-3) = \\;?",
+    "numericAnswer": -2.5,
+    "numericTolerance": 0.005,
+    "numericDisplay": "-5/2 (or -2.5)",
+    "hint": "Find f⁻¹(x) = (x - 7)/4 or solve 4x + 7 = -3 directly.",
+    "markingScheme": [
+      {
+        "stepLabel": "Set output equal to -3",
+        "marks": 1,
+        "explanation": "Solve 4x + 7 = -3.",
+        "mathLatex": "4x = -3 - 7 = -10"
+      },
+      {
+        "stepLabel": "Isolate x",
+        "marks": 1,
+        "explanation": "Divide by 4.",
+        "mathLatex": "f^{-1}(-3) = -\\frac{5}{2} = -2.5"
+      }
+    ],
+    "finalAnswerLatex": "-\\frac{5}{2} = -2.5"
+  },
+  {
+    "id": "u4_num_5",
+    "unit": 4,
+    "sectionRef": "Section 4.4",
+    "exerciseAlignment": "Exercise 4.2 · Review Ex 4 (Q8)",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Board Standard",
+    "prompt": "For g(x) = (3x - 2) / (4x + 5), what number is excluded from the domain of g⁻¹(x)? (Enter exact fraction or decimal.)",
+    "promptLatex": "g(x) = \\frac{3x - 2}{4x + 5}",
+    "numericAnswer": 0.75,
+    "numericTolerance": 0.005,
+    "numericDisplay": "3/4 (or 0.75)",
+    "hint": "Solve y = (3x - 2)/(4x + 5) for x to inspect the new denominator of g⁻¹(x).",
+    "markingScheme": [
+      {
+        "stepLabel": "Solve for x in terms of y",
+        "marks": 1,
+        "explanation": "y(4x + 5) = 3x - 2 gives x(4y - 3) = -5y - 2.",
+        "mathLatex": "g^{-1}(x) = \\frac{-5x - 2}{4x - 3}"
+      },
+      {
+        "stepLabel": "Find excluded denominator root",
+        "marks": 1,
+        "explanation": "Set 4x - 3 = 0.",
+        "mathLatex": "x = \\frac{3}{4} = 0.75"
+      }
+    ],
+    "finalAnswerLatex": "\\frac{3}{4} = 0.75"
+  },
+  {
+    "id": "u5_num_1",
+    "unit": 5,
+    "sectionRef": "Section 5.1",
+    "exerciseAlignment": "Exercise 5.1",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Simplify (x² - 16)/(x² - 8x + 16) for x ≠ 4, then evaluate the reduced fraction at x = 12.",
+    "promptLatex": "\\left.\\frac{x^2 - 16}{x^2 - 8x + 16}\\right|_{x = 12}",
+    "numericAnswer": 2,
+    "numericTolerance": 0.005,
+    "numericDisplay": "2",
+    "hint": "Factor numerator as (x - 4)(x + 4) and denominator as (x - 4)².",
+    "markingScheme": [
+      {
+        "stepLabel": "Reduce to lowest form",
+        "marks": 1,
+        "explanation": "Cancel (x - 4).",
+        "mathLatex": "\\frac{(x - 4)(x + 4)}{(x - 4)^2} = \\frac{x + 4}{x - 4}"
+      },
+      {
+        "stepLabel": "Evaluate at x = 12",
+        "marks": 1,
+        "explanation": "(12 + 4)/(12 - 4) = 16/8.",
+        "mathLatex": "\\frac{16}{8} = 2"
+      }
+    ],
+    "finalAnswerLatex": "2"
+  },
+  {
+    "id": "u5_num_2",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "exerciseAlignment": "Exercise 5.2",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Simplify 3x/(x - 2) - 6/(x - 2) for x ≠ 2. What constant number does this expression equal?",
+    "promptLatex": "\\frac{3x}{x - 2} - \\frac{6}{x - 2} \\quad (x \\neq 2)",
+    "numericAnswer": 3,
+    "numericTolerance": 0.005,
+    "numericDisplay": "3",
+    "hint": "Combine the numerators over (x - 2) and factor out 3.",
+    "markingScheme": [
+      {
+        "stepLabel": "Combine over common denominator",
+        "marks": 1,
+        "explanation": "Write (3x - 6)/(x - 2).",
+        "mathLatex": "\\frac{3x - 6}{x - 2} = \\frac{3(x - 2)}{x - 2}"
+      },
+      {
+        "stepLabel": "Cancel (x - 2)",
+        "marks": 1,
+        "explanation": "For x ≠ 2, (x - 2)/(x - 2) = 1.",
+        "mathLatex": "3"
+      }
+    ],
+    "finalAnswerLatex": "3"
+  },
+  {
+    "id": "u5_num_3",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "exerciseAlignment": "Exercise 5.3",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "Simplify [(x² - 25)/(2x + 6)] · [(x + 3)/(x + 5)], then evaluate the result at x = 0 (enter as a negative fraction or decimal).",
+    "promptLatex": "\\frac{x^2 - 25}{2x + 6} \\cdot \\frac{x + 3}{x + 5} \\quad \\text{at } x = 0",
+    "numericAnswer": -2.5,
+    "numericTolerance": 0.005,
+    "numericDisplay": "-5/2 (or -2.5)",
+    "hint": "Factor x² - 25 and 2x + 6, cancel common factors, then substitute x = 0.",
+    "markingScheme": [
+      {
+        "stepLabel": "Factor and cancel",
+        "marks": 1,
+        "explanation": "Cancel (x + 5) and (x + 3).",
+        "mathLatex": "\\frac{(x - 5)(x + 5)}{2(x + 3)} \\cdot \\frac{x + 3}{x + 5} = \\frac{x - 5}{2}"
+      },
+      {
+        "stepLabel": "Substitute x = 0",
+        "marks": 1,
+        "explanation": "(0 - 5)/2 = -5/2.",
+        "mathLatex": "-\\frac{5}{2} = -2.5"
+      }
+    ],
+    "finalAnswerLatex": "-\\frac{5}{2} = -2.5"
+  },
+  {
+    "id": "u5_num_4",
+    "unit": 5,
+    "sectionRef": "Section 5.3 (Retained Type i)",
+    "exerciseAlignment": "Exercise 5.4 Q1 (i–iii)",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "Find the positive root of x⁴ - 13x² + 36 = 0 that is greater than 2.5.",
+    "promptLatex": "x^4 - 13x^2 + 36 = 0",
+    "numericAnswer": 3,
+    "numericTolerance": 0.005,
+    "numericDisplay": "3",
+    "hint": "Let y = x², factor (y - 4)(y - 9) = 0, then pick the positive root > 2.5.",
+    "markingScheme": [
+      {
+        "stepLabel": "Solve quadratic in y = x²",
+        "marks": 1,
+        "explanation": "y = 4 or y = 9.",
+        "mathLatex": "(x^2 - 4)(x^2 - 9) = 0 \\implies x = \\pm 2, \\pm 3"
+      },
+      {
+        "stepLabel": "Select root > 2.5",
+        "marks": 1,
+        "explanation": "Among positive roots 2 and 3, only 3 > 2.5.",
+        "mathLatex": "x = 3"
+      }
+    ],
+    "finalAnswerLatex": "3"
+  },
+  {
+    "id": "u5_num_5",
+    "unit": 5,
+    "sectionRef": "Section 5.3 (Retained Type i)",
+    "exerciseAlignment": "Exercise 5.4 Q1 (i–iii)",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Board Standard",
+    "prompt": "For the Type (i) equation 16x⁴ - 40x² + 9 = 0, enter the smaller positive real root (as a fraction or decimal).",
+    "promptLatex": "16x^4 - 40x^2 + 9 = 0",
+    "numericAnswer": 0.5,
+    "numericTolerance": 0.005,
+    "numericDisplay": "1/2 (or 0.5)",
+    "hint": "Substitute y = x² and factor 16y² - 40y + 9 = (4y - 1)(4y - 9) = 0.",
+    "markingScheme": [
+      {
+        "stepLabel": "Factor quadratic in y = x²",
+        "marks": 1,
+        "explanation": "4y = 1 or 4y = 9.",
+        "mathLatex": "(4x^2 - 1)(4x^2 - 9) = 0 \\implies x^2 = \\frac{1}{4}, \\; \\frac{9}{4}"
+      },
+      {
+        "stepLabel": "Select smaller positive root",
+        "marks": 1,
+        "explanation": "Positive roots are 1/2 and 3/2.",
+        "mathLatex": "x = \\frac{1}{2} = 0.5"
+      }
+    ],
+    "finalAnswerLatex": "\\frac{1}{2} = 0.5"
+  },
+  {
+    "id": "u6_num_1",
+    "unit": 6,
+    "sectionRef": "Section 6.2",
+    "exerciseAlignment": "Exercise 6.1",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Calculate the magnitude |v| of the vector v = -5i + 12j.",
+    "promptLatex": "|{-5\\mathbf{i} + 12\\mathbf{j}}|",
+    "numericAnswer": 13,
+    "numericTolerance": 0.005,
+    "numericDisplay": "13",
+    "hint": "Use |v| = √((-5)² + 12²).",
+    "markingScheme": [
+      {
+        "stepLabel": "Substitute into norm formula",
+        "marks": 1,
+        "explanation": "Square both components.",
+        "mathLatex": "\\sqrt{(-5)^2 + 12^2} = \\sqrt{25 + 144}"
+      },
+      {
+        "stepLabel": "Evaluate square root",
+        "marks": 1,
+        "explanation": "√169 = 13.",
+        "mathLatex": "13"
+      }
+    ],
+    "finalAnswerLatex": "13"
+  },
+  {
+    "id": "u6_num_2",
+    "unit": 6,
+    "sectionRef": "Sections 6.1–6.2",
+    "exerciseAlignment": "Exercise 6.1 · Review Ex 6 (Q2)",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Easy",
+    "prompt": "Find the value of scalar k if (3k + 2)i + 5j = -7i + 5j.",
+    "promptLatex": "(3k + 2)\\mathbf{i} + 5\\mathbf{j} = -7\\mathbf{i} + 5\\mathbf{j}",
+    "numericAnswer": -3,
+    "numericTolerance": 0.005,
+    "numericDisplay": "-3",
+    "hint": "Equate the i-components: 3k + 2 = -7.",
+    "markingScheme": [
+      {
+        "stepLabel": "Equate i-components",
+        "marks": 1,
+        "explanation": "Set coefficients of i equal.",
+        "mathLatex": "3k + 2 = -7 \\implies 3k = -9"
+      },
+      {
+        "stepLabel": "Solve for k",
+        "marks": 1,
+        "explanation": "Divide by 3.",
+        "mathLatex": "k = -3"
+      }
+    ],
+    "finalAnswerLatex": "-3"
+  },
+  {
+    "id": "u6_num_3",
+    "unit": 6,
+    "sectionRef": "Section 6.4",
+    "exerciseAlignment": "Exercise 6.2",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "If a = 3i - 4j and b = -2i + 7j, what is the i-component of 2a - 3b?",
+    "promptLatex": "2\\mathbf{a} - 3\\mathbf{b}, \\quad \\mathbf{a} = 3\\mathbf{i} - 4\\mathbf{j}, \\; \\mathbf{b} = -2\\mathbf{i} + 7\\mathbf{j}",
+    "numericAnswer": 12,
+    "numericTolerance": 0.005,
+    "numericDisplay": "12",
+    "hint": "Focus on the i-coefficients: 2(3) - 3(-2).",
+    "markingScheme": [
+      {
+        "stepLabel": "Compute scalar multiples",
+        "marks": 1,
+        "explanation": "2a = 6i - 8j and -3b = +6i - 21j.",
+        "mathLatex": "2\\mathbf{a} - 3\\mathbf{b} = (6 + 6)\\mathbf{i} + (-8 - 21)\\mathbf{j}"
+      },
+      {
+        "stepLabel": "Read i-component",
+        "marks": 1,
+        "explanation": "Coefficient of i is 12.",
+        "mathLatex": "12"
+      }
+    ],
+    "finalAnswerLatex": "12"
+  },
+  {
+    "id": "u6_num_4",
+    "unit": 6,
+    "sectionRef": "Section 6.5",
+    "exerciseAlignment": "Exercise 6.2",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Medium",
+    "prompt": "Find the j-component of the unit vector û in the direction of u = 8i - 6j. (Enter as a negative fraction or decimal.)",
+    "promptLatex": "\\hat{\\mathbf{u}} \\text{ for } \\mathbf{u} = 8\\mathbf{i} - 6\\mathbf{j}",
+    "numericAnswer": -0.6,
+    "numericTolerance": 0.005,
+    "numericDisplay": "-3/5 (or -0.6)",
+    "hint": "Compute |u| = 10, then divide the j-coefficient -6 by 10.",
+    "markingScheme": [
+      {
+        "stepLabel": "Find magnitude |u|",
+        "marks": 1,
+        "explanation": "√(8² + (-6)²) = 10.",
+        "mathLatex": "\\hat{\\mathbf{u}} = \\frac{8}{10}\\mathbf{i} - \\frac{6}{10}\\mathbf{j} = \\frac{4}{5}\\mathbf{i} - \\frac{3}{5}\\mathbf{j}"
+      },
+      {
+        "stepLabel": "Extract j-component",
+        "marks": 1,
+        "explanation": "Coefficient of j is -3/5 = -0.6.",
+        "mathLatex": "-\\frac{3}{5} = -0.6"
+      }
+    ],
+    "finalAnswerLatex": "-\\frac{3}{5} = -0.6"
+  },
+  {
+    "id": "u6_num_5",
+    "unit": 6,
+    "sectionRef": "Section 6.4",
+    "exerciseAlignment": "Exercise 6.2",
+    "format": "Numerical",
+    "marks": 2,
+    "difficulty": "Board Standard",
+    "prompt": "Find the scalar m (as a fraction or decimal) so that vectors u = 4i + 6j and v = -3i + mj are parallel.",
+    "promptLatex": "\\mathbf{u} = 4\\mathbf{i} + 6\\mathbf{j} \\parallel \\mathbf{v} = -3\\mathbf{i} + m\\mathbf{j}",
+    "numericAnswer": -4.5,
+    "numericTolerance": 0.005,
+    "numericDisplay": "-9/2 (or -4.5)",
+    "hint": "Parallel vectors have equal component ratios: m / 6 = -3 / 4.",
+    "markingScheme": [
+      {
+        "stepLabel": "Set up ratio equality",
+        "marks": 1,
+        "explanation": "Compare i and j ratios.",
+        "mathLatex": "\\frac{m}{6} = \\frac{-3}{4}"
+      },
+      {
+        "stepLabel": "Solve for m",
+        "marks": 1,
+        "explanation": "m = -18 / 4 = -9/2.",
+        "mathLatex": "m = -\\frac{9}{2} = -4.5"
+      }
+    ],
+    "finalAnswerLatex": "-\\frac{9}{2} = -4.5"
+  }
+]

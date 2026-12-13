@@ -1,0 +1,469 @@
+{
+  "unit": 5,
+  "chapterTitle": "Algebraic Fractions",
+  "retainedScopeSummary": "Sections 5.1 & 5.2 · Section 5.3 (Type i only) · Exercises 5.1, 5.2, 5.3 (Complete) · Exercise 5.4 Q1 (i–iii) · Review Ex 5 Q1 (i–vi), Q2, Q3, Q4 (i–ii)",
+  "excludedGuardrailNote": "Section 5.3 Types (ii)–(iv) (Exponential, Reciprocal, and (x+a)(x+b)(x+c)(x+d)=k), Exercise 5.4 Q1 (iv–xii), Section 5.4 Real World Problems, Exercise 5.5, and Review Ex 5 (Q1 vii–viii, Q4 iii–vii, Q5–Q7) are excluded under the revised ALP.",
+  "introduction": "Algebraic fractions extend the arithmetic of ordinary fractions to polynomials. In Chapter 5, you learn how to factor numerator and denominator polynomials to reduce expressions to lowest form, combine fractions using a Least Common Denominator (LCD), and solve Type (i) fourth-degree equations by reducing them to quadratics.",
+  "learningObjectives": [
+    "Identify algebraic fractions and state excluded values where the denominator becomes zero.",
+    "Factor polynomials using common factors, difference of squares, and sum/difference of cubes to reduce fractions.",
+    "Add and subtract algebraic fractions accurately using factored Least Common Denominators (LCD).",
+    "Multiply and divide rational expressions by factoring first and inverting divisors.",
+    "Solve retained Section 5.3 Type (i) biquadratic equations ax⁴ + bx² + c = 0 via y = x² substitution."
+  ],
+  "topics": [
+    {
+      "id": "ch5_t1_simplification",
+      "sectionRef": "Section 5.1",
+      "exerciseAlignment": "Exercise 5.1 · Review Ex 5 (Q1 i–ii, Q2)",
+      "title": "Fundamental Concepts & Simplification of Algebraic Fractions",
+      "explanation": "An algebraic fraction P(x)/Q(x) behaves just like a numerical fraction such as 12/18: to simplify it, you break both top and bottom into multiplied factors and cancel identical factors. You can NEVER cancel terms that are being added or subtracted—only factors that multiply the whole numerator and denominator.",
+      "whyMethodMatters": "Factoring before cancelling exposes hidden common binomials like (x - 3) or (x² + 2x + 4) and ensures you do not cancel illegally across addition/subtraction signs.",
+      "definitions": [
+        {
+          "term": "Algebraic Fraction",
+          "explanation": "An expression P(x)/Q(x) where P(x) and Q(x) are polynomials and Q(x) ≠ 0.",
+          "formulaLatex": "\\frac{P(x)}{Q(x)}, \\quad Q(x) \\neq 0"
+        },
+        {
+          "term": "Lowest Form",
+          "explanation": "A fraction whose numerator and denominator have no common factor of degree 1 or higher.",
+          "formulaLatex": "\\gcd\\bigl(P(x), Q(x)\\bigr) = 1"
+        }
+      ],
+      "rulesAndFormulas": [
+        {
+          "title": "Difference of Squares & Cubes",
+          "latex": "a^2 - b^2 = (a - b)(a + b), \\quad a^3 \\pm b^3 = (a \\pm b)(a^2 \\mp ab + b^2)",
+          "note": "Essential factoring formulas for Exercise 5.1."
+        },
+        {
+          "title": "Opposite Binomial Identity",
+          "latex": "\\frac{b - a}{a - b} = -1 \\quad (a \\neq b)",
+          "note": "Factor -1 out when terms are written in reversed subtraction order."
+        }
+      ],
+      "solvedExamples": [
+        {
+          "id": "ch5_t1_ex1",
+          "title": "Solved Example 1: Reducing via Quadratic Factoring",
+          "problemText": "Reduce (3x² - 27) / (x² + x - 12) to its lowest form.",
+          "problemLatex": "\\frac{3x^2 - 27}{x^2 + x - 12}",
+          "hint": "Take out 3 from the numerator first, then factor both quadratic expressions.",
+          "whyMethod": "Pulling out the numerical GCF 3 reveals a clean difference of squares (x² - 9).",
+          "steps": [
+            {
+              "label": "Step 1 · Factor the numerator",
+              "explanation": "Factor out 3, then factor x² - 9.",
+              "mathLatex": "3x^2 - 27 = 3(x^2 - 9) = 3(x - 3)(x + 3)"
+            },
+            {
+              "label": "Step 2 · Factor the denominator",
+              "explanation": "Find two numbers multiplying to -12 and adding to +1 (+4 and -3).",
+              "mathLatex": "x^2 + x - 12 = (x + 4)(x - 3)"
+            },
+            {
+              "label": "Step 3 · Cancel the common factor",
+              "explanation": "Cancel (x - 3) for x ≠ 3, -4.",
+              "mathLatex": "\\frac{3(x - 3)(x + 3)}{(x + 4)(x - 3)} = \\frac{3(x + 3)}{x + 4}"
+            }
+          ],
+          "finalAnswerLatex": "\\frac{3(x + 3)}{x + 4}, \\quad x \\neq -4, 3"
+        },
+        {
+          "id": "ch5_t1_ex2",
+          "title": "Solved Example 2: Difference of Cubes Reduction",
+          "problemText": "Simplify (x³ - 64) / (x² - 16).",
+          "problemLatex": "\\frac{x^3 - 64}{x^2 - 16}",
+          "hint": "Rewrite 64 as 4³ and 16 as 4².",
+          "whyMethod": "Recognizing 64 = 4³ lets you apply a³ - b³ directly.",
+          "steps": [
+            {
+              "label": "Step 1 · Apply cube and square identities",
+              "explanation": "Factor numerator with a = x, b = 4.",
+              "mathLatex": "\\frac{(x - 4)(x^2 + 4x + 16)}{(x - 4)(x + 4)}"
+            },
+            {
+              "label": "Step 2 · Cancel (x - 4)",
+              "explanation": "Divide numerator and denominator by (x - 4) for x ≠ ±4.",
+              "mathLatex": "\\frac{x^2 + 4x + 16}{x + 4}"
+            }
+          ],
+          "finalAnswerLatex": "\\frac{x^2 + 4x + 16}{x + 4}, \\quad x \\neq \\pm 4"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "mistake": "Cancelling individual terms across + or - signs.",
+          "wrongLatex": "\\frac{x^2 + 5}{x^2 + 9} = \\frac{5}{9}",
+          "correction": "x² is an added term, NOT a factor of the numerator or denominator. Neither expression can be simplified further.",
+          "rightLatex": "\\frac{x^2 + 5}{x^2 + 9} \\text{ is already in lowest form}"
+        }
+      ],
+      "conceptCheck": {
+        "id": "ch5_t1_cc",
+        "prompt": "Simplify (x² - 49) / (x² - 14x + 49) for x ≠ 7:",
+        "promptLatex": "\\frac{x^2 - 49}{x^2 - 14x + 49}",
+        "hint": "The denominator is a perfect square trinomial (x - 7)².",
+        "options": [
+          {"id": "a", "label": "(x + 7) / (x - 7)", "latex": "\\frac{x + 7}{x - 7}"},
+          {"id": "b", "label": "(x - 7) / (x + 7)", "latex": "\\frac{x - 7}{x + 7}"},
+          {"id": "c", "label": "-1 / 14x", "latex": "-\\frac{1}{14x}"},
+          {"id": "d", "label": "1 / (x - 7)", "latex": "\\frac{1}{x - 7}"}
+        ],
+        "correctOptionId": "a",
+        "explanation": "[(x - 7)(x + 7)] / (x - 7)² cancels one (x - 7), leaving (x + 7) / (x - 7)."
+      }
+    },
+    {
+      "id": "ch5_t2_operations",
+      "sectionRef": "Section 5.2",
+      "exerciseAlignment": "Exercises 5.2 & 5.3 · Review Ex 5 (Q1 iii–iv, Q3)",
+      "title": "Addition, Subtraction, Multiplication, and Division",
+      "diagramType": "fraction_lcd",
+      "explanation": "To add or subtract algebraic fractions with different denominators, factor every denominator first so you can build the smallest possible Least Common Denominator (LCD). For multiplication and division, factor all numerators and denominators, flip any fraction after a ÷ sign, and cancel matching factors before multiplying across.",
+      "whyMethodMatters": "Factoring denominators before building the LCD avoids bloated higher-degree polynomials and keeps arithmetic clean.",
+      "definitions": [
+        {
+          "term": "Least Common Denominator (LCD)",
+          "explanation": "The product of each distinct denominator factor raised to the highest power it appears in any denominator."
+        },
+        {
+          "term": "Reciprocal (Multiplicative Inverse)",
+          "explanation": "Swapping numerator and denominator turns division A/B ÷ C/D into multiplication A/B · D/C.",
+          "formulaLatex": "\\frac{A}{B} \\div \\frac{C}{D} = \\frac{A}{B} \\cdot \\frac{D}{C}"
+        }
+      ],
+      "rulesAndFormulas": [
+        {
+          "title": "LCD Addition / Subtraction",
+          "latex": "\\frac{A}{D_1} \\pm \\frac{B}{D_2} = \\frac{A(\\text{LCD}/D_1) \\pm B(\\text{LCD}/D_2)}{\\text{LCD}}",
+          "note": "Always place parentheses around subtracted numerators."
+        }
+      ],
+      "solvedExamples": [
+        {
+          "id": "ch5_t2_ex1",
+          "title": "Solved Example 1: Subtracting Fractions with Factored LCD",
+          "problemText": "Simplify 5/(x - 4) - 3x/(x² - 16).",
+          "problemLatex": "\\frac{5}{x - 4} - \\frac{3x}{x^2 - 16}",
+          "hint": "Factor x² - 16 = (x - 4)(x + 4) to spot the LCD.",
+          "whyMethod": "Because (x - 4) already divides (x² - 16), the LCD is simply (x - 4)(x + 4).",
+          "steps": [
+            {
+              "label": "Step 1 · Factor denominators",
+              "explanation": "Rewrite x² - 16 as (x - 4)(x + 4).",
+              "mathLatex": "\\frac{5}{x - 4} - \\frac{3x}{(x - 4)(x + 4)}"
+            },
+            {
+              "label": "Step 2 · Combine over the LCD",
+              "explanation": "Multiply top and bottom of the first fraction by (x + 4).",
+              "mathLatex": "\\frac{5(x + 4) - 3x}{(x - 4)(x + 4)} = \\frac{5x + 20 - 3x}{x^2 - 16}"
+            },
+            {
+              "label": "Step 3 · Collect like terms",
+              "explanation": "Combine 5x - 3x = 2x and factor out 2.",
+              "mathLatex": "\\frac{2x + 20}{x^2 - 16} = \\frac{2(x + 10)}{x^2 - 16}"
+            }
+          ],
+          "finalAnswerLatex": "\\frac{2(x + 10)}{x^2 - 16}, \\quad x \\neq \\pm 4"
+        },
+        {
+          "id": "ch5_t2_ex2",
+          "title": "Solved Example 2: Dividing Rational Expressions",
+          "problemText": "Divide and simplify (x² - 9)/(x² + 4x) ÷ (x - 3)/(x² - 16).",
+          "problemLatex": "\\frac{x^2 - 9}{x^2 + 4x} \\div \\frac{x - 3}{x^2 - 16}",
+          "hint": "Flip the second fraction and factor all four polynomials.",
+          "whyMethod": "Inverting first prevents cancelling across a division sign by accident.",
+          "steps": [
+            {
+              "label": "Step 1 · Convert to multiplication and factor",
+              "explanation": "Multiply by the reciprocal of the divisor.",
+              "mathLatex": "\\frac{(x - 3)(x + 3)}{x(x + 4)} \\cdot \\frac{(x - 4)(x + 4)}{x - 3}"
+            },
+            {
+              "label": "Step 2 · Cancel common factors",
+              "explanation": "Cancel (x - 3) and (x + 4).",
+              "mathLatex": "\\frac{(x + 3)(x - 4)}{x}"
+            }
+          ],
+          "finalAnswerLatex": "\\frac{(x + 3)(x - 4)}{x}, \\quad x \\neq -4, 0, 3, 4"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "mistake": "Cancelling factors BEFORE flipping the divisor in a division problem.",
+          "wrongLatex": "\\frac{x+2}{x-1} \\div \\frac{x+2}{3} \\to \\frac{1}{x-1} \\div \\frac{1}{3}",
+          "correction": "Always invert the divisor into multiplication first, then cancel numerator against denominator.",
+          "rightLatex": "\\frac{x+2}{x-1} \\cdot \\frac{3}{x+2} = \\frac{3}{x-1}"
+        }
+      ],
+      "conceptCheck": {
+        "id": "ch5_t2_cc",
+        "prompt": "Find the simplified sum: 2/(x - 3) + 1/(x + 3)",
+        "hint": "Combine 2(x + 3) + 1(x - 3) over (x - 3)(x + 3).",
+        "options": [
+          {"id": "a", "label": "3 / (x² - 9)", "latex": "\\frac{3}{x^2 - 9}"},
+          {"id": "b", "label": "(3x + 3) / (x² - 9)", "latex": "\\frac{3x + 3}{x^2 - 9}"},
+          {"id": "c", "label": "(3x - 3) / (x² - 9)", "latex": "\\frac{3x - 3}{x^2 - 9}"},
+          {"id": "d", "label": "3x / (x² - 9)", "latex": "\\frac{3x}{x^2 - 9}"}
+        ],
+        "correctOptionId": "b",
+        "explanation": "[2(x + 3) + (x - 3)] / (x² - 9) = (2x + 6 + x - 3) / (x² - 9) = (3x + 3) / (x² - 9)."
+      }
+    },
+    {
+      "id": "ch5_t3_reducible_type1",
+      "sectionRef": "Section 5.3 (Retained Type i)",
+      "exerciseAlignment": "Exercise 5.4 Q1 (i–iii) · Review Ex 5 (Q1 v–vi, Q4 i–ii)",
+      "title": "Equations Reducible to Quadratic Form (Type i)",
+      "diagramType": "biquadratic_flow",
+      "explanation": "Under the revised ALP, Section 5.3 retains Type (i) equations reducible to quadratic form: fourth-degree equations containing only x⁴, x², and a constant (ax⁴ + bx² + c = 0). By substituting y = x², the equation becomes an ordinary quadratic ay² + by + c = 0. Once you find y, you substitute back x² = y to recover the values of x.",
+      "whyMethodMatters": "We do not have a quick factoring trick directly for x⁴ unless we notice x⁴ = (x²)². Substitution turns a 4th-degree puzzle into familiar 2nd-degree algebra.",
+      "definitions": [
+        {
+          "term": "Type (i) Biquadratic Equation",
+          "explanation": "An equation of the form ax⁴ + bx² + c = 0 (a ≠ 0) that becomes quadratic under y = x².",
+          "formulaLatex": "ax^4 + bx^2 + c = 0 \\xrightarrow{\\; y = x^2 \\;} ay^2 + by + c = 0"
+        }
+      ],
+      "rulesAndFormulas": [
+        {
+          "title": "Back-Substitution Rule",
+          "latex": "x^2 = y \\; (y > 0) \\implies x = \\pm\\sqrt{y}",
+          "note": "If y < 0, then x² = y has no real solution."
+        }
+      ],
+      "solvedExamples": [
+        {
+          "id": "ch5_t3_ex1",
+          "title": "Solved Example 1: Solving x⁴ - 17x² + 16 = 0",
+          "problemText": "Solve x⁴ - 17x² + 16 = 0 over ℝ.",
+          "problemLatex": "x^4 - 17x^2 + 16 = 0",
+          "hint": "Let y = x² so the equation becomes y² - 17y + 16 = 0.",
+          "whyMethod": "Factoring y² - 17y + 16 = 0 finds the positive squares y = 1 and y = 16 cleanly.",
+          "steps": [
+            {
+              "label": "Step 1 · Substitute y = x²",
+              "explanation": "Rewrite x⁴ as (x²)² = y².",
+              "mathLatex": "y^2 - 17y + 16 = 0"
+            },
+            {
+              "label": "Step 2 · Factor the quadratic in y",
+              "explanation": "(-1) × (-16) = 16 and -1 - 16 = -17.",
+              "mathLatex": "(y - 1)(y - 16) = 0 \\implies y = 1 \\text{ or } y = 16"
+            },
+            {
+              "label": "Step 3 · Back-substitute x² = y",
+              "explanation": "Take both positive and negative square roots.",
+              "mathLatex": "x^2 = 1 \\implies x = \\pm 1; \\quad x^2 = 16 \\implies x = \\pm 4"
+            }
+          ],
+          "finalAnswerLatex": "\\text{Solution Set} = \\{\\pm 1, \\pm 4\\}"
+        },
+        {
+          "id": "ch5_t3_ex2",
+          "title": "Solved Example 2: Leading Coefficient a > 1",
+          "problemText": "Find the solution set of 4x⁴ - 13x² + 9 = 0.",
+          "problemLatex": "4x^4 - 13x^2 + 9 = 0",
+          "hint": "Substitute y = x² and split -13y as -4y - 9y.",
+          "whyMethod": "Splitting the middle term solves 4y² - 13y + 9 = 0 without needing large quadratic formula arithmetic.",
+          "steps": [
+            {
+              "label": "Step 1 · Substitute y = x²",
+              "explanation": "Convert to quadratic in y.",
+              "mathLatex": "4y^2 - 13y + 9 = 0"
+            },
+            {
+              "label": "Step 2 · Factor by grouping",
+              "explanation": "4y(y - 1) - 9(y - 1) = 0.",
+              "mathLatex": "(4y - 9)(y - 1) = 0 \\implies y = \\frac{9}{4} \\text{ or } y = 1"
+            },
+            {
+              "label": "Step 3 · Solve for x",
+              "explanation": "Take square roots of both positive values.",
+              "mathLatex": "x = \\pm\\frac{3}{2}, \\; \\pm 1"
+            }
+          ],
+          "finalAnswerLatex": "\\left\\{\\pm 1, \\pm\\frac{3}{2}\\right\\}"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "mistake": "Stopping after finding y = 1 and y = 16 without back-substituting x² = y.",
+          "wrongLatex": "\\text{S.S.} = \\{1, 16\\}",
+          "correction": "The original variable is x, not y. You must solve x² = y and include ± signs.",
+          "rightLatex": "\\text{S.S.} = \\{\\pm 1, \\pm 4\\}"
+        }
+      ],
+      "conceptCheck": {
+        "id": "ch5_t3_cc",
+        "prompt": "What is the real solution set of x⁴ - 29x² + 100 = 0?",
+        "hint": "Look for two factors of 100 that add to 29 (4 and 25).",
+        "options": [
+          {"id": "a", "label": "{4, 25}", "latex": "\\{4, 25\\}"},
+          {"id": "b", "label": "{±2, ±5}", "latex": "\\{\\pm 2, \\pm 5\\}"},
+          {"id": "c", "label": "{2, 5}", "latex": "\\{2, 5\\}"},
+          {"id": "d", "label": "{±4, ±25}", "latex": "\\{\\pm 4, \\pm 25\\}"}
+        ],
+        "correctOptionId": "b",
+        "explanation": "(x² - 4)(x² - 25) = 0 gives x = ±2 and x = ±5."
+      }
+    }
+  ],
+  "interactiveExercises": [
+    {
+      "id": "ch5_ex_1",
+      "sectionRef": "Section 5.1",
+      "exerciseAlignment": "Exercise 5.1",
+      "difficulty": "Easy",
+      "prompt": "Reduce (x² - 1) / (x² + 2x + 1) to lowest form (x ≠ -1):",
+      "promptLatex": "\\frac{x^2 - 1}{x^2 + 2x + 1}",
+      "hint": "Factor the numerator as (x - 1)(x + 1) and the denominator as (x + 1)².",
+      "options": [
+        {"id": "a", "label": "(x - 1) / (x + 1)", "latex": "\\frac{x - 1}{x + 1}"},
+        {"id": "b", "label": "(x + 1) / (x - 1)", "latex": "\\frac{x + 1}{x - 1}"},
+        {"id": "c", "label": "-1 / (2x + 1)", "latex": "\\frac{-1}{2x + 1}"},
+        {"id": "d", "label": "x - 1", "latex": "x - 1"}
+      ],
+      "correctOptionId": "a",
+      "solutionSteps": [
+        {
+          "label": "Step 1 · Factor top and bottom",
+          "explanation": "Use difference of squares and perfect square.",
+          "mathLatex": "\\frac{(x - 1)(x + 1)}{(x + 1)^2}"
+        },
+        {
+          "label": "Step 2 · Cancel (x + 1)",
+          "explanation": "Divide numerator and denominator by (x + 1).",
+          "mathLatex": "\\frac{x - 1}{x + 1}"
+        }
+      ],
+      "finalAnswerLatex": "\\frac{x - 1}{x + 1}, \\; x \\neq -1"
+    },
+    {
+      "id": "ch5_ex_2",
+      "sectionRef": "Section 5.2",
+      "exerciseAlignment": "Exercise 5.2",
+      "difficulty": "Easy",
+      "prompt": "Subtract and simplify: x/(x - 5) - 5/(x - 5) for x ≠ 5:",
+      "promptLatex": "\\frac{x}{x - 5} - \\frac{5}{x - 5}",
+      "hint": "The denominators are already identical!",
+      "options": [
+        {"id": "a", "label": "0", "latex": "0"},
+        {"id": "b", "label": "1", "latex": "1"},
+        {"id": "c", "label": "-1", "latex": "-1"},
+        {"id": "d", "label": "(x - 5)²", "latex": "(x - 5)^2"}
+      ],
+      "correctOptionId": "b",
+      "solutionSteps": [
+        {
+          "label": "Step 1 · Combine numerators",
+          "explanation": "Keep the common denominator (x - 5).",
+          "mathLatex": "\\frac{x - 5}{x - 5} = 1"
+        }
+      ],
+      "finalAnswerLatex": "1, \\; x \\neq 5"
+    },
+    {
+      "id": "ch5_ex_3",
+      "sectionRef": "Section 5.2",
+      "exerciseAlignment": "Exercise 5.3",
+      "difficulty": "Medium",
+      "prompt": "Multiply and simplify: [(x² - 4) / (x + 5)] · [(x² - 25) / (x + 2)]",
+      "promptLatex": "\\frac{x^2 - 4}{x + 5} \\cdot \\frac{x^2 - 25}{x + 2}",
+      "hint": "Factor both (x² - 4) and (x² - 25) as differences of squares.",
+      "options": [
+        {"id": "a", "label": "(x - 2)(x - 5)", "latex": "(x - 2)(x - 5)"},
+        {"id": "b", "label": "(x + 2)(x + 5)", "latex": "(x + 2)(x + 5)"},
+        {"id": "c", "label": "(x - 2) / (x - 5)", "latex": "\\frac{x - 2}{x - 5}"},
+        {"id": "d", "label": "x² - 10", "latex": "x^2 - 10"}
+      ],
+      "correctOptionId": "a",
+      "solutionSteps": [
+        {
+          "label": "Step 1 · Factor both numerators",
+          "explanation": "Rewrite x² - 4 and x² - 25.",
+          "mathLatex": "\\frac{(x - 2)(x + 2)}{x + 5} \\cdot \\frac{(x - 5)(x + 5)}{x + 2}"
+        },
+        {
+          "label": "Step 2 · Cancel (x + 2) and (x + 5)",
+          "explanation": "Only (x - 2)(x - 5) remains.",
+          "mathLatex": "(x - 2)(x - 5)"
+        }
+      ],
+      "finalAnswerLatex": "(x - 2)(x - 5), \\; x \\neq -5, -2"
+    },
+    {
+      "id": "ch5_ex_4",
+      "sectionRef": "Section 5.3 (Retained Type i)",
+      "exerciseAlignment": "Exercise 5.4 Q1 (i–iii)",
+      "difficulty": "Medium",
+      "prompt": "Find the solution set of x⁴ - 20x² + 64 = 0:",
+      "promptLatex": "x^4 - 20x^2 + 64 = 0",
+      "hint": "Let y = x² and factor y² - 20y + 64 = 0 using 4 and 16.",
+      "options": [
+        {"id": "a", "label": "{±4, ±8}", "latex": "\\{\\pm 4, \\pm 8\\}"},
+        {"id": "b", "label": "{±2, ±4}", "latex": "\\{\\pm 2, \\pm 4\\}"},
+        {"id": "c", "label": "{4, 16}", "latex": "\\{4, 16\\}"},
+        {"id": "d", "label": "{2, 4}", "latex": "\\{2, 4\\}"}
+      ],
+      "correctOptionId": "b",
+      "solutionSteps": [
+        {
+          "label": "Step 1 · Substitute y = x² and factor",
+          "explanation": "(y - 4)(y - 16) = 0 gives y = 4, 16.",
+          "mathLatex": "x^2 = 4 \\text{ or } x^2 = 16"
+        },
+        {
+          "label": "Step 2 · Take square roots",
+          "explanation": "Include positive and negative roots.",
+          "mathLatex": "x = \\pm 2, \\; \\pm 4"
+        }
+      ],
+      "finalAnswerLatex": "\\{\\pm 2, \\pm 4\\}"
+    },
+    {
+      "id": "ch5_ex_5",
+      "sectionRef": "Section 5.3 (Retained Type i)",
+      "exerciseAlignment": "Exercise 5.4 Q1 (i–iii) · Review Ex 5 (Q4 ii)",
+      "difficulty": "Board Standard",
+      "prompt": "Solve 2x⁴ - 19x² + 9 = 0 over ℝ:",
+      "promptLatex": "2x^4 - 19x^2 + 9 = 0",
+      "hint": "Substitute y = x² to factor 2y² - 19y + 9 = (2y - 1)(y - 9) = 0.",
+      "options": [
+        {"id": "a", "label": "{±1/√2, ±3}", "latex": "\\{\\pm\\tfrac{1}{\\sqrt{2}}, \\pm 3\\}"},
+        {"id": "b", "label": "{±1/2, ±9}", "latex": "\\{\\pm\\tfrac{1}{2}, \\pm 9\\}"},
+        {"id": "c", "label": "{±√2, ±3}", "latex": "\\{\\pm\\sqrt{2}, \\pm 3\\}"},
+        {"id": "d", "label": "{1/2, 9}", "latex": "\\{\\tfrac{1}{2}, 9\\}"}
+      ],
+      "correctOptionId": "a",
+      "solutionSteps": [
+        {
+          "label": "Step 1 · Factor quadratic in y = x²",
+          "explanation": "2y² - 18y - y + 9 = 0.",
+          "mathLatex": "(2y - 1)(y - 9) = 0 \\implies y = \\frac{1}{2} \\text{ or } y = 9"
+        },
+        {
+          "label": "Step 2 · Back-substitute x² = y",
+          "explanation": "Take square roots.",
+          "mathLatex": "x = \\pm\\frac{1}{\\sqrt{2}}, \\; \\pm 3"
+        }
+      ],
+      "finalAnswerLatex": "\\left\\{\\pm\\frac{1}{\\sqrt{2}}, \\pm 3\\right\\}"
+    }
+  ],
+  "revisionSummary": {
+    "keyTakeaways": [
+      "Always factor polynomials completely before cancelling common multiplicative factors.",
+      "Build LCDs from factored denominators and distribute minus signs carefully when subtracting.",
+      "For division, multiply by the reciprocal of the divisor before cancelling.",
+      "Retained Section 5.3 Type (i) equations ax⁴ + bx² + c = 0 reduce to quadratics via y = x²."
+    ],
+    "examChecklist": [
+      "Master Exercises 5.1, 5.2, and 5.3 in full.",
+      "Practice ONLY parts (i), (ii), and (iii) of Exercise 5.4 Q1 (parts iv–xii are excluded).",
+      "Review Questions 1 (i–vi), 2, 3, and 4 (i, ii) of Review Exercise 5."
+    ]
+  }
+}

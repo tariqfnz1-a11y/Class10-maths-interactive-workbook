@@ -1,0 +1,119 @@
+[
+  {
+    "id": "f_u4_1",
+    "unit": 4,
+    "sectionRef": "Sections 4.1–4.2",
+    "title": "Function Mapping & Domain/Range",
+    "latex": "f: A \\to B, \\quad y = f(x), \\quad \\text{Range}(f) = \\{f(x) \\mid x \\in \\text{Dom}(f)\\}",
+    "description": "Every element x in the domain maps to exactly one image y in the codomain.",
+    "examNote": "Exclude values causing zero denominators or negative radicands under even roots."
+  },
+  {
+    "id": "f_u4_2",
+    "unit": 4,
+    "sectionRef": "Section 4.2",
+    "title": "Rational & Radical Domain Rules",
+    "latex": "\\frac{P(x)}{Q(x)} \\implies Q(x) \\neq 0; \\qquad \\sqrt{g(x)} \\implies g(x) \\ge 0",
+    "description": "Algebraic restrictions for real-valued rational and square-root functions.",
+    "examNote": "If √g(x) lies in a denominator, use strict inequality g(x) > 0."
+  },
+  {
+    "id": "f_u4_3",
+    "unit": 4,
+    "sectionRef": "Section 4.3",
+    "title": "Standard Quadratic & Absolute-Value Vertex Forms",
+    "latex": "f(x) = a(x - h)^2 + k, \\qquad g(x) = a|x - h| + k",
+    "description": "Both standard curves have vertex at (h, k) and axis of symmetry x = h.",
+    "examNote": "When a > 0, the minimum value is k and range is [k, ∞)."
+  },
+  {
+    "id": "f_u4_4",
+    "unit": 4,
+    "sectionRef": "Section 4.3",
+    "title": "Parabola Vertex Coordinate",
+    "latex": "f(x) = ax^2 + bx + c \\implies x_{\\text{vertex}} = -\\frac{b}{2a}, \\; y_{\\text{vertex}} = f\\!\\left(-\\frac{b}{2a}\\right)",
+    "description": "Finds the turning point of a standard quadratic function directly from coefficients.",
+    "examNote": "Often tested in domain/range and standard graph short questions."
+  },
+  {
+    "id": "f_u4_5",
+    "unit": 4,
+    "sectionRef": "Section 4.4",
+    "title": "Inverse Function Definition & Reflection",
+    "latex": "y = f(x) \\iff x = f^{-1}(y); \\qquad f\\bigl(f^{-1}(x)\\bigr) = x, \\; f^{-1}\\bigl(f(x)\\bigr) = x",
+    "description": "An inverse exists on the entire domain iff f passes the Horizontal Line Test (1-to-1).",
+    "examNote": "Dom(f⁻¹) = Range(f) and Range(f⁻¹) = Dom(f); graphs reflect across y = x."
+  },
+  {
+    "id": "f_u5_1",
+    "unit": 5,
+    "sectionRef": "Section 5.1",
+    "title": "Core Factoring Identities for Algebraic Fractions",
+    "latex": "a^2 - b^2 = (a - b)(a + b); \\qquad a^3 \\pm b^3 = (a \\pm b)(a^2 \\mp ab + b^2)",
+    "description": "Factor numerator and denominator polynomials completely before cancelling common factors.",
+    "examNote": "Note that (b - a)/(a - b) simplifies to -1 for a ≠ b."
+  },
+  {
+    "id": "f_u5_2",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "title": "Addition & Subtraction via LCD",
+    "latex": "\\frac{A}{D_1} \\pm \\frac{B}{D_2} = \\frac{A \\cdot (\\text{LCD}/D_1) \\pm B \\cdot (\\text{LCD}/D_2)}{\\text{LCD}}",
+    "description": "Factor every denominator first to form the Least Common Denominator.",
+    "examNote": "Always wrap subtracted numerators in parentheses before distributing the minus sign."
+  },
+  {
+    "id": "f_u5_3",
+    "unit": 5,
+    "sectionRef": "Section 5.2",
+    "title": "Multiplication & Division of Rational Expressions",
+    "latex": "\\frac{A}{B} \\cdot \\frac{C}{D} = \\frac{AC}{BD}; \\qquad \\frac{A}{B} \\div \\frac{C}{D} = \\frac{A}{B} \\cdot \\frac{D}{C} \\; (C \\neq 0)",
+    "description": "Convert division into multiplication by the reciprocal, then cancel common factors.",
+    "examNote": "State excluded values from both original denominators and the divisor numerator."
+  },
+  {
+    "id": "f_u5_4",
+    "unit": 5,
+    "sectionRef": "Section 5.3 (Retained Type i)",
+    "title": "Biquadratic Substitution (Type i)",
+    "latex": "ax^4 + bx^2 + c = 0 \\xrightarrow{\\; y = x^2 \\;} ay^2 + by + c = 0 \\implies x = \\pm\\sqrt{y}",
+    "description": "Reduces retained fourth-degree even-power equations into standard quadratics.",
+    "examNote": "ALP Guardrail: Only Type (i) forms matching Ex 5.4 Q1 (i–iii) are examinable."
+  },
+  {
+    "id": "f_u6_1",
+    "unit": 6,
+    "sectionRef": "Sections 6.1–6.2",
+    "title": "Position Vector & Displacement Between Points",
+    "latex": "\\overrightarrow{OP} = x\\mathbf{i} + y\\mathbf{j}; \\qquad \\overrightarrow{AB} = \\overrightarrow{OB} - \\overrightarrow{OA} = (x_2 - x_1)\\mathbf{i} + (y_2 - y_1)\\mathbf{j}",
+    "description": "Expresses a plane vector in standard rectangular components using basis vectors i and j.",
+    "examNote": "Always compute Terminal minus Initial (OB - OA)."
+  },
+  {
+    "id": "f_u6_2",
+    "unit": 6,
+    "sectionRef": "Section 6.2",
+    "title": "Magnitude (Norm) & Equality of Vectors",
+    "latex": "|x\\mathbf{i} + y\\mathbf{j}| = \\sqrt{x^2 + y^2}; \\qquad a\\mathbf{i} + b\\mathbf{j} = c\\mathbf{i} + d\\mathbf{j} \\iff a = c,\\; b = d",
+    "description": "Magnitude equals the Euclidean length; equal vectors have identical i and j coefficients.",
+    "examNote": "Magnitude is always ≥ 0."
+  },
+  {
+    "id": "f_u6_3",
+    "unit": 6,
+    "sectionRef": "Sections 6.3–6.4",
+    "title": "Vector Addition, Subtraction & Scalar Multiplication",
+    "latex": "\\mathbf{u} \\pm \\mathbf{v} = (u_x \\pm v_x)\\mathbf{i} + (u_y \\pm v_y)\\mathbf{j}; \\qquad k\\mathbf{u} = (ku_x)\\mathbf{i} + (ku_y)\\mathbf{j}",
+    "description": "Component-wise linear operations; parallel vectors satisfy v = k u for non-zero scalar k.",
+    "examNote": "If k < 0, scalar multiplication reverses the vector direction."
+  },
+  {
+    "id": "f_u6_4",
+    "unit": 6,
+    "sectionRef": "Section 6.5",
+    "title": "Unit Vector & Target-Magnitude Scaling",
+    "latex": "\\hat{\\mathbf{v}} = \\frac{\\mathbf{v}}{|\\mathbf{v}|} = \\frac{x}{\\sqrt{x^2+y^2}}\\mathbf{i} + \\frac{y}{\\sqrt{x^2+y^2}}\\mathbf{j}; \\qquad \\mathbf{w} = m\\hat{\\mathbf{v}}",
+    "description": "Normalizes any non-zero vector to length 1, or scales to desired magnitude m.",
+    "examNote": "A vector a i + b j is a unit vector if and only if a² + b² = 1."
+  }
+]
