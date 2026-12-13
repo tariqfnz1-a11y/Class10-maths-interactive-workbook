@@ -1,9 +1,9 @@
 import React from 'react';
 import {Download, Flag, RotateCcw, CheckCircle2, ArrowRight} from 'lucide-react';
-import {StudentProgressState, UnitId} from '../../types/mathApp';
-import {UNIT_OVERVIEWS} from '../../data/syllabusData';
-import {CHAPTER_WORKBOOKS} from '../../data/chapters';
-import {QUESTION_BANK} from '../../data/questionBankData';
+import {StudentProgressState, UnitId} from './mathApp';
+import {UNIT_OVERVIEWS} from './syllabusData';
+import {CHAPTER_WORKBOOKS} from './index';
+import {QUESTION_BANK} from './questionBankData';
 
 interface ProgressTrackerProps {
   progress: StudentProgressState;

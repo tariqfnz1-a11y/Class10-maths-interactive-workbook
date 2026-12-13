@@ -1,7 +1,7 @@
 import React from 'react';
 import {ArrowLeft, Printer} from 'lucide-react';
-import {ActiveExamSession, UnitId} from '../../types/mathApp';
-import {FullAssessmentReport} from '../../utils/assessmentEngine';
+import {ActiveExamSession, UnitId} from './mathApp';
+import {FullAssessmentReport} from './assessmentEngine';
 
 interface PrintableResultSheetProps {
   session: ActiveExamSession;

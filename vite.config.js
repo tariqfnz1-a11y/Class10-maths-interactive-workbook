@@ -10,7 +10,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export default defineConfig(({command}) => {
   return {
     // Use root path during local dev (`vite`), and the GitHub Pages repository subpath for `vite build`
-    base: command === 'build' ? '/class10-maths-interactive-workbook/' : '/',
+    base: command === 'build' ? '/Class10-maths-interactive-workbook/' : '/',
     plugins: [
       react(),
       tailwindcss(),

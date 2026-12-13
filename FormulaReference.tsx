@@ -1,8 +1,8 @@
 import React, {useMemo, useState} from 'react';
 import {Printer, Search} from 'lucide-react';
-import {UnitId} from '../../types/mathApp';
-import {FORMULA_ENTRIES} from '../../data/formulaData';
-import {MathTex} from '../MathTex';
+import {UnitId} from './mathApp';
+import {FORMULA_ENTRIES} from './formulaData';
+import {MathTex} from './MathTex';
 
 export const FormulaReference: React.FC = () => {
   const [unitFilter, setUnitFilter] = useState<'all' | UnitId>('all');

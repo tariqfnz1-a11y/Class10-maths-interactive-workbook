@@ -41,7 +41,7 @@ npm run dev
 npm run lint
 
 # Build production static site into ./dist
-# Uses base path /class10-maths-interactive-workbook/
+# Uses base path /Class10-maths-interactive-workbook/
 npm run build
 
 # Preview production build locally
@@ -54,9 +54,9 @@ npm run preview
 
 This repository is pre-configured for free public hosting at:
 
-`https://<your-github-username>.github.io/class10-maths-interactive-workbook/`
+`https://<your-github-username>.github.io/Class10-maths-interactive-workbook/`
 
-1. Create a public GitHub repository named **`class10-maths-interactive-workbook`**.
+1. Create a public GitHub repository named **`Class10-maths-interactive-workbook`**.
 2. Push all project files to the **`main`** branch.
 3. In GitHub, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
 4. The workflow in `.github/workflows/deploy.yml` automatically installs packages, runs `npm run lint`, builds `dist/` with `npm run build`, and publishes the live site.

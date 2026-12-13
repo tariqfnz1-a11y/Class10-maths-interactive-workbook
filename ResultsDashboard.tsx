@@ -6,10 +6,10 @@ import {
   PracticeQuestion,
   StudentProgressState,
   UnitId,
-} from '../../types/mathApp';
-import {evaluateAssessmentSession, getOrderedOptions} from '../../utils/assessmentEngine';
-import {isNumericalAnswerCorrect} from '../../utils/numberParser';
-import {MathTex} from '../MathTex';
+} from './mathApp';
+import {evaluateAssessmentSession, getOrderedOptions} from './assessmentEngine';
+import {isNumericalAnswerCorrect} from './numberParser';
+import {MathTex} from './MathTex';
 import {PrintableResultSheet} from './PrintableResultSheet';
 
 interface ResultsDashboardProps {

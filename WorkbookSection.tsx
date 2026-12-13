@@ -11,13 +11,13 @@ import {
   Shuffle,
   Sliders,
 } from 'lucide-react';
-import {StudentProgressState, UnitId} from '../../types/mathApp';
-import {CHAPTER_WORKBOOKS} from '../../data/chapters';
-import {MathTex} from '../MathTex';
+import {StudentProgressState, UnitId} from './mathApp';
+import {CHAPTER_WORKBOOKS} from './index';
+import {MathTex} from './MathTex';
 import {TopicDiagrams} from './TopicDiagrams';
-import {Unit4GraphLab} from '../labs/Unit4GraphLab';
-import {Unit5FractionLab} from '../labs/Unit5FractionLab';
-import {Unit6VectorLab} from '../labs/Unit6VectorLab';
+import {Unit4GraphLab} from './Unit4GraphLab';
+import {Unit5FractionLab} from './Unit5FractionLab';
+import {Unit6VectorLab} from './Unit6VectorLab';
 
 interface WorkbookSectionProps {
   activeUnit: UnitId;

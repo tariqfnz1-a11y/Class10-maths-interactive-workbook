@@ -6,18 +6,18 @@ import {
   PracticeQuestion,
   StudentProgressState,
   UnitId,
-} from './types/mathApp';
-import {clearProgress, loadProgress, saveProgress} from './utils/storage';
-import {Header} from './components/layout/Header';
-import {Footer} from './components/layout/Footer';
-import {HomeDashboard} from './components/home/HomeDashboard';
-import {WorkbookSection} from './components/workbook/WorkbookSection';
-import {PracticeSection} from './components/practice/PracticeSection';
-import {MockExamSection} from './components/exam/MockExamSection';
-import {ResultsDashboard} from './components/exam/ResultsDashboard';
-import {ProgressTracker} from './components/reference/ProgressTracker';
-import {FormulaReference} from './components/reference/FormulaReference';
-import {AlpSyllabusInfo} from './components/reference/AlpSyllabusInfo';
+} from './mathApp';
+import {clearProgress, loadProgress, saveProgress} from './storage';
+import {Header} from './Header';
+import {Footer} from './Footer';
+import {HomeDashboard} from './HomeDashboard';
+import {WorkbookSection} from './WorkbookSection';
+import {PracticeSection} from './PracticeSection';
+import {MockExamSection} from './MockExamSection';
+import {ResultsDashboard} from './ResultsDashboard';
+import {ProgressTracker} from './ProgressTracker';
+import {FormulaReference} from './FormulaReference';
+import {AlpSyllabusInfo} from './AlpSyllabusInfo';
 
 const VALID_VIEWS: AppView[] = [
   'home',

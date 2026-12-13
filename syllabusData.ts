@@ -1,4 +1,4 @@
-import {AlpSyllabusItem, UnitOverview} from '../types/mathApp';
+import {AlpSyllabusItem, UnitOverview} from './mathApp';
 import alpSyllabusJson from './alpSyllabus.json';
 
 export const UNIT_OVERVIEWS: UnitOverview[] = [

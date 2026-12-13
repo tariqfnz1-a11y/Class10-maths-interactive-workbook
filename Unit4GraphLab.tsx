@@ -1,6 +1,6 @@
 import React, {useMemo, useState} from 'react';
 import {CheckCircle2, AlertTriangle, RotateCcw} from 'lucide-react';
-import {MathTex} from '../MathTex';
+import {MathTex} from './MathTex';
 
 type FunctionFamily = 'linear' | 'quadratic' | 'sqrt' | 'reciprocal' | 'abs';
 

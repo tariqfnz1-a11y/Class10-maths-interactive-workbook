@@ -1,5 +1,5 @@
 import React from 'react';
-import {ChapterTopic} from '../../types/mathApp';
+import {ChapterTopic} from './mathApp';
 
 interface TopicDiagramsProps {
   type: NonNullable<ChapterTopic['diagramType']>;

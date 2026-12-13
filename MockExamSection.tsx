@@ -20,15 +20,15 @@ import {
   StudentExamDetails,
   StudentProgressState,
   UnitId,
-} from '../../types/mathApp';
-import {QUESTION_BANK} from '../../data/questionBankData';
+} from './mathApp';
+import {QUESTION_BANK} from './questionBankData';
 import {
   buildBlueprintPaper,
   getOrderedOptions,
   getQuestionSection,
-} from '../../utils/assessmentEngine';
-import {parseStudentNumber} from '../../utils/numberParser';
-import {MathTex} from '../MathTex';
+} from './assessmentEngine';
+import {parseStudentNumber} from './numberParser';
+import {MathTex} from './MathTex';
 import {PrintableExamPaper} from './PrintableExamPaper';
 
 interface MockExamSectionProps {

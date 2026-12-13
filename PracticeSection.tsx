@@ -17,16 +17,16 @@ import {
   QuestionFormat,
   StudentProgressState,
   UnitId,
-} from '../../types/mathApp';
-import {QUESTION_BANK} from '../../data/questionBankData';
+} from './mathApp';
+import {QUESTION_BANK} from './questionBankData';
 import {
   buildCustomAssessment,
   buildOptionOrderMap,
   evaluateAssessmentSession,
   getOrderedOptions,
-} from '../../utils/assessmentEngine';
-import {isNumericalAnswerCorrect} from '../../utils/numberParser';
-import {MathTex} from '../MathTex';
+} from './assessmentEngine';
+import {isNumericalAnswerCorrect} from './numberParser';
+import {MathTex} from './MathTex';
 
 interface PracticeSectionProps {
   initialUnitFilter: 'all' | UnitId;

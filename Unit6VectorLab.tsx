@@ -1,6 +1,6 @@
 import React, {useMemo, useState} from 'react';
 import {RotateCcw} from 'lucide-react';
-import {MathTex} from '../MathTex';
+import {MathTex} from './MathTex';
 
 type VectorOp = 'add' | 'sub' | 'scalar' | 'unit';
 

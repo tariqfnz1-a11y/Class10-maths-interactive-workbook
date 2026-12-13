@@ -6,7 +6,7 @@ import {
   QuestionFormat,
   UnitId,
   WeakTopicSummary,
-} from '../types/mathApp';
+} from './mathApp';
 import {isNumericalAnswerCorrect} from './numberParser';
 
 export interface AssessmentConfig {

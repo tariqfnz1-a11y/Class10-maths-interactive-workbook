@@ -1,4 +1,4 @@
-import {ChapterWorkbook, UnitId} from '../../types/mathApp';
+import {ChapterWorkbook, UnitId} from './mathApp';
 import chapter4Json from './chapter4.json';
 import chapter5Json from './chapter5.json';
 import chapter6Json from './chapter6.json';

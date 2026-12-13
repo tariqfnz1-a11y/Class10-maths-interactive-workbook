@@ -1,4 +1,4 @@
-import {StudentProgressState} from '../types/mathApp';
+import {StudentProgressState} from './mathApp';
 
 const STORAGE_KEY = 'tmb_math10_bise2027_v1';
 

@@ -1,6 +1,6 @@
 import React, {useMemo, useState} from 'react';
 import {CheckCircle2, AlertTriangle} from 'lucide-react';
-import {MathTex} from '../MathTex';
+import {MathTex} from './MathTex';
 
 type LabMode = 'type1' | 'fractions';
 

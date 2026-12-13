@@ -1,7 +1,7 @@
 import React, {useState} from 'react';
 import {CheckCircle2, ShieldAlert} from 'lucide-react';
-import {UnitId} from '../../types/mathApp';
-import {ALP_SYLLABUS_ITEMS, UNIT_OVERVIEWS} from '../../data/syllabusData';
+import {UnitId} from './mathApp';
+import {ALP_SYLLABUS_ITEMS, UNIT_OVERVIEWS} from './syllabusData';
 
 export const AlpSyllabusInfo: React.FC = () => {
   const [unitFilter, setUnitFilter] = useState<'all' | UnitId>('all');

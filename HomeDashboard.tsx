@@ -1,8 +1,8 @@
 import React from 'react';
 import {ArrowRight, Award, BookMarked, CheckCircle2, ClipboardCheck, ShieldCheck} from 'lucide-react';
-import {AppView, StudentProgressState, UnitId} from '../../types/mathApp';
-import {CHAPTER_WORKBOOKS} from '../../data/chapters';
-import {QUESTION_BANK} from '../../data/questionBankData';
+import {AppView, StudentProgressState, UnitId} from './mathApp';
+import {CHAPTER_WORKBOOKS} from './index';
+import {QUESTION_BANK} from './questionBankData';
 import {ChapterCards} from './ChapterCards';
 
 interface HomeDashboardProps {

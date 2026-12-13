@@ -1,5 +1,5 @@
 import React from 'react';
-import {AppView} from '../../types/mathApp';
+import {AppView} from './mathApp';
 
 interface FooterProps {
   onNavigate: (view: AppView) => void;

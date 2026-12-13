@@ -1,8 +1,8 @@
 import React, {useState} from 'react';
 import {ArrowLeft, Printer} from 'lucide-react';
-import {PracticeQuestion, StudentExamDetails} from '../../types/mathApp';
-import {getOrderedOptions, getQuestionSection} from '../../utils/assessmentEngine';
-import {MathTex} from '../MathTex';
+import {PracticeQuestion, StudentExamDetails} from './mathApp';
+import {getOrderedOptions, getQuestionSection} from './assessmentEngine';
+import {MathTex} from './MathTex';
 
 interface PrintableExamPaperProps {
   title: string;

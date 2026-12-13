@@ -1,6 +1,6 @@
 import React, {useState} from 'react';
 import {Menu, X} from 'lucide-react';
-import {AppView} from '../../types/mathApp';
+import {AppView} from './mathApp';
 
 interface HeaderProps {
   activeView: AppView;
